@@ -1,0 +1,56 @@
+{
+  "styles": {
+    "kids": "Style: coloured pencil drawing on textured cream paper, visible pencil strokes and cross-hatching, slightly smudged, warm and childlike, simple proportions, the paper grain showing through. Not glossy, not 3D, not digital-looking.",
+    "couples": "Style: 1950s-60s mid-century modern illustration, stylised geometric figures, flat shapes with dry-brush and stipple textures, a limited palette of mustard, burnt orange, teal, deep red and off-black on cream, playful and elegant like a vintage book cover or travel poster. Not glossy, not 3D."
+  },
+  "cover_template": "This is the flat front cover of a square picture book, filling the whole image edge to edge, no book mockup, no table, no background around it. {subject} The title is hand-lettered in the same style and reads exactly: \"{title}\". There is no other text: no author name, no subtitle, no logo. {style}",
+  "mockup_template": "The attached image is the exact front cover artwork of a square hardcover book. Show that exact cover, unchanged (same artwork, same title lettering, same colours), printed on a real square hardcover book with a visible spine thickness and page edges. {scene} Make it look like a real photo taken on a phone: natural window light, realistic shadows and paper texture, slightly imperfect framing, no extra text, no watermark, no other books with readable titles. Square 1:1.",
+  "products": [
+    {
+      "handle": "beanstalk-adventure", "file": "kids-beanstalk", "line": "kids",
+      "title": "The Beanstalk Adventure",
+      "story": "The child trades the family cow for magic beans, climbs a beanstalk into the clouds, outsmarts a grumpy giant and rescues a golden-egg-laying hen.",
+      "subject": "A cheerful 5-year-old South Asian girl with two braids in a yellow dress climbing a giant curly beanstalk up into fluffy clouds, a small castle peeking out above, a happy cow waving from the ground far below.",
+      "scene": "The book stands upright on a light wooden shelf in a child's bedroom, next to a small plant and a wooden toy, soft morning light."
+    },
+    {
+      "handle": "three-bears", "file": "kids-three-bears", "line": "kids",
+      "title": "The Three Bears",
+      "story": "A gentle Goldilocks retelling: the child wanders into a cosy cottage, tries three bowls of porridge and three chairs, says sorry and makes three new furry friends.",
+      "subject": "A curious 4-year-old boy with curly dark hair in a red jumper peeking around the door of a cosy forest cottage, where three friendly bears in aprons sit at a table with three bowls of porridge.",
+      "scene": "The book lies at a slight angle on a cream knitted blanket beside a well-loved teddy bear, warm afternoon light."
+    },
+    {
+      "handle": "goodnight-little-one", "file": "kids-goodnight", "line": "kids",
+      "title": "Goodnight, Little One",
+      "story": "A bedtime adventure: the child floats up to the moon, says goodnight to the stars, a sleepy owl and everyone they love, then drifts home to bed.",
+      "subject": "A sleepy 3-year-old girl in star pyjamas sitting on a crescent moon hugging a teddy bear, a little owl beside her, a starry night sky and the rooftops of her town far below.",
+      "scene": "The book is held in a parent's hands at bedtime, cover facing the camera, a warm bedside lamp glowing in the background, slightly dim cozy light."
+    },
+    {
+      "handle": "story-of-us", "file": "valentine-story-of-us", "line": "couples",
+      "title": "The Story of Us",
+      "story": "The couple's relationship from the day they met: first trip, first home and the little moments only they know.",
+      "subject": "A young South Asian couple walking hand in hand down a city street at dusk under strings of lights, past little shops and a cafe, a skyline behind them, small hearts in the sky.",
+      "scene": "The book lies on a linen tablecloth on a café table with two cups of coffee and a few red rose petals, soft daylight."
+    },
+    {
+      "handle": "reasons-i-love-you", "file": "valentine-reasons-i-love-you", "line": "couples",
+      "title": "Reasons I Love You",
+      "story": "A page for every reason the buyer loves their partner, each illustrated as a small moment of the two of them.",
+      "subject": "A large heart shape made from many tiny vignettes of the same couple: dancing in the kitchen, sharing an umbrella, reading together, walking a dog, laughing over coffee.",
+      "scene": "The book sits on a pale pink surface next to a small gift box wrapped with a red ribbon and a blank card, soft daylight."
+    },
+    {
+      "handle": "love-in-comics", "file": "valentine-love-in-comics", "line": "couples",
+      "title": "Our Love in Comics",
+      "story": "The couple's love story as a comic: the awkward first date, the thermostat fight, the big adventures.",
+      "subject": "A playful comic-strip layout of four panels showing the same couple: a nervous first date, a silly argument over the thermostat, a road trip in a little car, and a hug on a rooftop. Panels drawn in the same mid-century style with bold simple shapes.",
+      "scene": "The book lies on a wooden desk next to two coffee mugs and a pair of reading glasses, morning light from a window."
+    }
+  ],
+  "homepage_hero": {
+    "file": "homepage-hero-real", "model": "gemini-3-pro-image", "aspect": "16:9", "size": "2K",
+    "prompt": "A candid, unposed photo taken on a smartphone by a family member: a South Asian mother in her early 30s in a soft grey knit sweater and her 4-year-old daughter in pyjamas, sitting cross-legged on a slightly rumpled bed, reading a square hardcover picture book together. The book is open toward the camera and the page shows a warm coloured-pencil illustration of a little girl climbing a beanstalk. The girl is pointing at the picture and laughing; the mother is looking at her daughter, not at the camera, mid-smile. Make it look like a real everyday phone photo, not a stock photo or an ad: natural late-afternoon window light from one side, slightly uneven exposure, real skin texture with pores and small imperfections, flyaway hair, a wrinkled duvet, a few toys and a water cup on the bedside table, slightly off-centre framing, a little motion blur on the child's pointing hand, mild phone-camera noise and slight lens softness at the edges. Ordinary home, lived-in. 16:9 landscape. Avoid: perfect studio lighting, glossy or plastic skin, symmetrical posed faces, everyone looking at the camera, extra fingers, warped book pages, any text or watermark."
+  }
+}
