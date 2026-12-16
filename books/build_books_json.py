@@ -108,9 +108,21 @@ SAMPLES = {
   'the-great-x': {'POWER_1': 'flight', 'POWER_2': 'super strength', 'POWER_1_DISCOVERY': '{they} could float! {Their} feet just lifted right off the floor.', 'POWER_2_DISCOVERY': '{they} lifted the sofa with one finger. With Grandpa still on it.', 'SIDEKICK_1': 'Ruby', 'SIDEKICK_2': 'Kai', 'VILLAIN': 'Professor Grumblebot', 'VILLAIN_ENTRANCE': 'Suddenly, a giant robot stomped into town. Inside was Professor Grumblebot, the grumpiest man in Brightvale.', 'VILLAIN_PLAN': "'Fun is ANNOYING!' he bellowed, and began sucking up every toy, ball and kite in the city with his Vacuum-o-Tron 3000.", 'VILLAIN_COUNTER': "The Vacuum-o-Tron sucked the heroes' powers right off course!", 'VILLAIN_TRAP': 'a giant toy box with a super-sticky lid', 'VILLAIN_WEAKNESS_HINT': "Grumblebot's robot only works when he's grumpy. What if he laughed?", 'VILLAIN_DEFEAT': 'The heroes told Grumblebot the funniest joke in the world. He giggled. He chuckled. He LAUGHED, and his robot fell apart into a pile of springs. Every toy came raining back down!', 'VILLAIN_REDEMPTION': 'Maybe you just need someone to play with.'},
   'the-story-of-our-life': {'MET_PLACE': "a friend's birthday party", 'PLACE_1': 'Paris', 'PLACE_2': 'Banff', 'PLACE_3': 'Lisbon', 'CHILD_NAME': 'Aria', 'PET_NAME': 'Biscuit'},
 }
+# Names used in the sample art, so the preview's default names match the pictures.
+ART_NAMES = {
+  'christmas-past-present-future': {'NAME_1': 'Sam', 'NAME_2': 'Alex'}, 'no-one-else-but-you': {'PARTNER': 'Sam', 'BUYER': 'Alex'},
+  'the-story-of-our-life': {'PARTNER': 'Sam', 'BUYER': 'Alex'}, 'goodnight': {'NAME': 'Mia'}, 'mighty-o-raptor': {'D1': 'Leo', 'D2': 'Zara', 'D3': 'Max'},
+  'beanstalk': {'NAME': 'Omar'}, 'journey-through-the-universe': {'NAME': 'Priya'}, 'book-of-trivia': {'NAME': 'Noah'},
+  'giant-steps': {'NAME': 'Amara', 'GIANT_WORD': 'Girl'}, 'the-great-x': {'NAME': 'Ethan', 'ALIAS': 'Captain Ethan'},
+  'academy-of-extraordinary-things': {'NAME': 'Leila'}, 'little-explorer-and-the-secret-world': {'NAME': 'Yusuf'},
+  'night-the-stars-went-missing': {'NAME': 'Hana'}, 'atlas-of-forgotten-worlds': {'NAME': 'Zayn', 'GRANDPARENT': 'Nani'},
+  'guardians-of-the-hidden-kingdom': {'NAME': 'Maya'}, 'last-hour-of-tomorrow': {'NAME': 'Ben'},
+}
+ART_PRONOUN = {'goodnight': 'she', 'journey-through-the-universe': 'she', 'giant-steps': 'she', 'academy-of-extraordinary-things': 'she', 'night-the-stars-went-missing': 'she', 'guardians-of-the-hidden-kingdom': 'she'}
 books = [parse(p) for p in sorted(ROOT.glob('*/*.md'))]
 for b in books:
-    b['samples'] = SAMPLES.get(b['id'], {})
+    b['samples'] = {**SAMPLES.get(b['id'], {}), **ART_NAMES.get(b['id'], {})}
+    b['sample_pronoun'] = ART_PRONOUN.get(b['id'], 'he')
 
 # Attach the sample art (books/art/<book>/<job>.jpg) made from art-run/jobs.json, where it exists.
 ART = ROOT / 'art'
