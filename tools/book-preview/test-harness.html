@@ -1,0 +1,136 @@
+<s-book-preview
+    class="block py-10"
+    data-src="https://raw.githubusercontent.com/rafaykalim/tofa-assets/main/books/books.json"
+    data-label-spread="Two-page illustration"
+    data-label-page="Single-page illustration"
+  >
+    <h1>Book preview</h1>
+    <p class="mb-8 max-w-2xl text-on-surface-secondary">Flip through every page...</p>
+
+    <p data-loading class="text-on-surface-secondary">Loading…</p>
+    <p data-error hidden role="alert" class="rounded-card border-s-4 border-s-critical bg-surface-secondary p-4">Error</p>
+
+    <div data-app hidden>
+      <div class="mb-6 flex flex-wrap items-end gap-4">
+        <div class="flex flex-col gap-1.5">
+          <label for="bp-book" class="text-sm font-medium">Book</label>
+          <select id="bp-book" data-book-select class="h-11 min-w-72 rounded-input border border-border bg-surface px-3 text-sm"></select>
+        </div>
+        <label class="flex h-11 cursor-pointer items-center gap-2 text-sm">
+          <input type="checkbox" data-review-toggle class="size-4 accent-interactive">
+          Review mode
+        </label>
+      </div>
+
+      <div class="mb-8">
+        <h2 data-book-title class="font-heading text-3xl"></h2>
+        <p data-book-meta class="mt-1 text-sm text-on-surface-secondary"></p>
+        <p data-book-summary class="mt-2 max-w-3xl"></p>
+      </div>
+
+      <div class="grid gap-8 md:grid-cols-[18rem_1fr]">
+        <aside class="flex flex-col gap-5">
+          <h3 class="text-sm font-medium">Personalize</h3>
+          <div data-fields class="flex flex-col gap-4"></div>
+          <div data-pronoun-wrap class="flex flex-col gap-1.5">
+            <label for="bp-pronoun" class="text-sm font-medium">Pronouns</label>
+            <select id="bp-pronoun" data-pronoun class="h-11 rounded-input border border-border bg-surface px-3 text-sm">
+              <option value="they">They</option>
+              <option value="he">He</option>
+              <option value="she">She</option>
+            </select>
+          </div>
+          <div class="flex flex-col gap-1.5">
+            <label for="bp-dedication" class="text-sm font-medium">Dedication</label>
+            <textarea id="bp-dedication" data-dedication rows="3" maxlength="200" class="rounded-input border border-border bg-surface p-3 text-sm" placeholder="Leave blank"></textarea>
+          </div>
+          <p class="rounded-card bg-surface-secondary p-3 text-xs text-on-surface-secondary">Sample illustrations.</p>
+          <button type="button" data-download>Download notes</button>
+
+          <details class="rounded-card border border-border p-3 text-sm">
+            <summary class="cursor-pointer font-medium">Art style and characters</summary>
+            <p data-style class="mt-3 text-on-surface-secondary"></p>
+            <ul data-cast class="mt-3 flex list-disc flex-col gap-2 ps-4 text-on-surface-secondary"></ul>
+          </details>
+          <details data-banks-wrap class="rounded-card border border-border p-3 text-sm">
+            <summary class="cursor-pointer font-medium">Options</summary>
+            <div data-banks class="mt-3 flex flex-col gap-4"></div>
+          </details>
+        </aside>
+
+        <div class="flex min-w-0 flex-col gap-5">
+          <div class="flex items-center justify-between gap-4">
+            <button type="button" data-prev>Previous</button>
+            <div class="text-center">
+              <p data-entry-label class="font-medium"></p>
+              <p class="text-xs text-on-surface-secondary"><span data-pages></span> · <span data-position></span></p>
+            </div>
+            <button type="button" data-next>Next</button>
+          </div>
+
+          <div data-art class="relative flex w-full flex-col overflow-hidden rounded-card border border-border bg-surface-secondary">
+            <div class="pointer-events-none absolute inset-y-0 left-1/2 w-px bg-border" aria-hidden="true"></div>
+            <p class="px-4 pt-3 text-xs uppercase tracking-wide text-on-surface-secondary"><span data-art-kind></span></p>
+            <p data-prompt hidden class="max-h-full overflow-auto whitespace-pre-line px-4 pt-2 text-xs text-on-surface-secondary"></p>
+            <div class="mt-auto p-4">
+              <p data-overlay class="mx-auto max-w-2xl whitespace-pre-line rounded-card bg-surface p-4 text-center font-heading text-lg leading-snug shadow-sm"></p>
+            </div>
+          </div>
+
+          <div data-text-wrap class="flex flex-col gap-2">
+            <div class="flex items-center justify-between gap-3">
+              <label for="bp-text" class="text-sm font-medium">Text on this page</label>
+              <span class="flex items-center gap-3">
+                <span data-edited hidden class="text-xs text-on-surface-secondary">Edited</span>
+                <button type="button" data-reset-page class="text-sm underline underline-offset-4 hover:no-underline">Reset</button>
+              </span>
+            </div>
+            <textarea id="bp-text" data-text rows="5" class="rounded-input border border-border bg-surface p-3 text-sm leading-relaxed"></textarea>
+          </div>
+
+          <div data-alts-wrap class="flex flex-col gap-2">
+            <p class="text-sm font-medium">Or pick a line</p>
+            <div data-alts class="flex flex-col gap-2"></div>
+          </div>
+
+          <p data-notes hidden class="whitespace-pre-line rounded-card bg-surface-secondary p-3 text-xs text-on-surface-secondary"></p>
+
+          <div data-review hidden class="flex flex-col gap-1.5 rounded-card border border-dashed border-border p-3">
+            <label for="bp-note" class="text-sm font-medium">Review note</label>
+            <textarea id="bp-note" data-note rows="3" class="rounded-input border border-border bg-surface p-3 text-sm" placeholder="What should change?"></textarea>
+          </div>
+
+          <nav aria-label="All pages">
+            <ol data-thumbs class="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-4"></ol>
+          </nav>
+        </div>
+      </div>
+    </div>
+
+    <template data-tpl="field">
+      <div class="flex flex-col gap-1.5">
+        <label class="text-sm font-medium"></label>
+        <input type="text" maxlength="40" class="h-11 rounded-input border border-border bg-surface px-3 text-sm">
+      </div>
+    </template>
+    <template data-tpl="alt">
+      <button type="button" class="flex flex-col items-start gap-0.5 rounded-card border border-border bg-surface p-3 text-start text-sm hover:border-interactive focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+        <span data-alt-tag class="text-xs uppercase tracking-wide text-on-surface-secondary"></span>
+        <span data-alt-line></span>
+      </button>
+    </template>
+    <template data-tpl="thumb">
+      <li>
+        <button type="button" class="flex h-full w-full items-start justify-between gap-2 rounded-card border border-border bg-surface p-2 text-start text-xs hover:border-interactive aria-[current=page]:border-interactive aria-[current=page]:bg-surface-secondary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+          <span data-thumb-label></span>
+          <span data-thumb-flag hidden class="shrink-0 rounded-full bg-interactive px-1.5 text-surface" aria-label="Has notes">•</span>
+        </button>
+      </li>
+    </template>
+    <template data-tpl="bank">
+      <div>
+        <p data-bank-title class="font-medium"></p>
+        <p data-bank-body class="mt-1 whitespace-pre-line text-xs text-on-surface-secondary"></p>
+      </div>
+    </template>
+  </s-book-preview>
