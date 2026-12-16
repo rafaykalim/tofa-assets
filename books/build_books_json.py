@@ -76,6 +76,8 @@ def parse(path):
             elif key in ('text', 'title (typeset)', 'title (typeset, comic logo style)', 'title (typeset on a paper label)') or key.startswith('text') or key.startswith('page ') and 'text' in key:
                 if val: cur['text'].append(val)
                 mode = 'text'
+            elif key.startswith('default'):
+                cur['text'].append('Default: ' + val); mode = None
             elif key.startswith('spot'):
                 cur['prompts'].append('Spot illustration: ' + val); mode = None
             else:
@@ -95,5 +97,18 @@ def parse(path):
     book['placeholders'] = sorted(set(re.findall(r'\{([A-Za-z0-9_]+)\}', json.dumps(book['entries']))))
     return book
 
+# Sample values for production slots, so the preview reads like a finished book.
+SAMPLES = {
+  'academy-of-extraordinary-things': {'HOUSE': 'Ember', 'HOUSE_TRAIT': 'courage', 'HOUSE_COLOUR': 'deep red', 'SUBJECT': 'Talking to Animals', 'SUBJECT_FIRST_LESSON': 'had a whole conversation with a very opinionated hedgehog', 'CREATURE': 'griffin', 'SUBJECT_CLUE': 'a family of mice told {them} where the greenhouse key was hidden'},
+  'atlas-of-forgotten-worlds': {'RIDDLE_LINE_W1': 'Where the green swallows stone, look for what\'s grown.', 'RIDDLE_LINE_W2': 'Where the deep keeps its song, you have known it all along.', 'RIDDLE_LINE_W3': 'Where the sand turns to glass, see what came to pass.', 'RIDDLE_LINE_W4': 'Where the island comes and goes, follow where the north wind blows.', 'WORLD_LESSONS': 'the patience of the jungle, the song of the deep, the honesty of the glass desert and the kindness of the lighthouse keeper', 'GRANDPARENT_OR_BUYER': 'Nani'},
+  'book-of-trivia': {'BIRTHDAY': 'June 14, 2021', 'BIRTH_WEEKDAY': 'Monday', 'SEASON': 'summer', 'BIRTHSTONE': 'pearl', 'BIRTH_FLOWER': 'the rose', 'STAR_SIGN': 'Gemini', 'STAR_SYMBOL': 'the Twins', 'BIRTH_YEAR': '2021', 'FACT_YEAR_1': '(researched fact about 2021)', 'FACT_YEAR_2': '(researched fact about 2021)', 'FACT_YEAR_3': '(researched fact about 2021)', 'DAYS_OLD': '2,000', 'FACT_AGE_1': '(researched: something else that is 5)', 'FACT_AGE_2': '(researched: something else that is 5)', 'BIRTH_DAY_MONTH': 'June 14', 'FACT_BDAY_1': '(researched June 14 fact)', 'FACT_BDAY_2': '(researched June 14 fact)', 'RECORD_1': 'the cheetah is the fastest land animal', 'I1': 'animals'},
+  'guardians-of-the-hidden-kingdom': {'CREATURE': 'griffin', 'ABILITY': 'light-weaving'},
+  'little-explorer-and-the-secret-world': {'CREATURE_1_LINE': 'a family of snails racing (very slowly) with tiny flags on their shells', 'CREATURE_2_LINE': 'a hundred fireflies, glowing like tiny stars', 'CREATURE_3_LINE': 'a large, friendly frog wearing a lily-pad hat'},
+  'night-the-stars-went-missing': {'ANIMAL': 'fox', 'SPACE_OBJECT_LINE': 'Saturn, spinning its rings like a hula hoop'},
+  'the-great-x': {'POWER_1': 'flight', 'POWER_2': 'super strength', 'POWER_1_DISCOVERY': '{they} could float! {Their} feet just lifted right off the floor.', 'POWER_2_DISCOVERY': '{they} lifted the sofa with one finger. With Grandpa still on it.', 'SIDEKICK_1': 'Ruby', 'SIDEKICK_2': 'Kai', 'VILLAIN': 'Professor Grumblebot', 'VILLAIN_ENTRANCE': 'Suddenly, a giant robot stomped into town. Inside was Professor Grumblebot, the grumpiest man in Brightvale.', 'VILLAIN_PLAN': "'Fun is ANNOYING!' he bellowed, and began sucking up every toy, ball and kite in the city with his Vacuum-o-Tron 3000.", 'VILLAIN_COUNTER': "The Vacuum-o-Tron sucked the heroes' powers right off course!", 'VILLAIN_TRAP': 'a giant toy box with a super-sticky lid', 'VILLAIN_WEAKNESS_HINT': "Grumblebot's robot only works when he's grumpy. What if he laughed?", 'VILLAIN_DEFEAT': 'The heroes told Grumblebot the funniest joke in the world. He giggled. He chuckled. He LAUGHED, and his robot fell apart into a pile of springs. Every toy came raining back down!', 'VILLAIN_REDEMPTION': 'Maybe you just need someone to play with.'},
+  'the-story-of-our-life': {'MET_PLACE': "a friend's birthday party", 'PLACE_1': 'Paris', 'PLACE_2': 'Banff', 'PLACE_3': 'Lisbon', 'CHILD_NAME': 'Aria', 'PET_NAME': 'Biscuit'},
+}
 books = [parse(p) for p in sorted(ROOT.glob('*/*.md'))]
+for b in books:
+    b['samples'] = SAMPLES.get(b['id'], {})
 json.dump({'books': books}, sys.stdout, ensure_ascii=False)

@@ -168,10 +168,10 @@ class SBookPreview extends HTMLElement {
 
   #value(key) {
     const v = this.#state.fields[key];
-    return v != null && v !== '' ? v : DEFAULTS[key];
+    return v != null && v !== '' ? v : (this.#book?.samples?.[key] ?? DEFAULTS[key]);
   }
 
-  #fill(text) {
+  #fill(text, depth = 0) {
     if (!text) return '';
     const p = PRONOUNS[this.#state.pronoun] || PRONOUNS.they;
     let out = text.replace(/\{DEDICATION\}\.?\s*Default(?: if left blank)?:\s*"([^"]*)"/, (_, def) => this.#value('DEDICATION') || def);
@@ -182,7 +182,7 @@ class SBookPreview extends HTMLElement {
       const v = this.#value(key);
       return v != null ? v : `[${key}]`;
     });
-    return out;
+    return depth < 1 && /\{[A-Za-z]/.test(out) ? this.#fill(out, depth + 1) : out;
   }
 
   #go(i) {
