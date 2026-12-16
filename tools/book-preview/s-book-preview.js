@@ -210,9 +210,28 @@ class SBookPreview extends HTMLElement {
     const wide = e.pages ? e.pages.length > 1 : /spread/i.test(e.label);
     this.#q('[data-art]').style.aspectRatio = wide ? '2 / 1' : '1 / 1';
     this.#q('[data-art-kind]').textContent = wide ? this.dataset.labelSpread : this.dataset.labelPage;
+    const base = this.dataset.src.replace(/[^/]*$/, '');
+    const img = this.#q('[data-art-img]');
+    if (e.image) {
+      img.src = base + e.image;
+      img.alt = `${this.#fill(e.label)}: ${this.dataset.labelSample}`;
+      img.hidden = false;
+    } else {
+      img.removeAttribute('src');
+      img.hidden = true;
+    }
+    const promptText = e.prompts.map((p) => this.#fill(p)).join('\n\n');
     const prompt = this.#q('[data-prompt]');
-    prompt.textContent = e.prompts.map((p) => this.#fill(p)).join('\n\n');
-    prompt.hidden = !review || !e.prompts.length;
+    prompt.textContent = promptText;
+    prompt.hidden = !review || !e.prompts.length || !!e.image;
+    const below = this.#q('[data-prompt-below]');
+    below.textContent = promptText;
+    below.hidden = !review || !e.prompts.length || !e.image;
+    const gallery = this.#q('[data-gallery]');
+    gallery.replaceChildren(...(e.images || []).map((src, k) => Object.assign(document.createElement('img'), {
+      src: base + src, alt: `${this.#fill(e.label)}: ${this.dataset.labelOption} ${k + 1}`, loading: 'lazy', className: this.dataset.galleryClass,
+    })));
+    gallery.hidden = !(e.images && e.images.length);
 
     const edited = this.#state.edits[this.#book.id]?.[this.#index];
     const text = edited ?? this.#fill(e.text);

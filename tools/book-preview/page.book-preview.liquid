@@ -8,6 +8,9 @@
     data-src="https://raw.githubusercontent.com/rafaykalim/tofa-assets/main/books/books.json"
     data-label-spread="{{ 'book_preview.art_spread' | t | escape }}"
     data-label-page="{{ 'book_preview.art_page' | t | escape }}"
+    data-label-sample="{{ 'book_preview.sample_art' | t | escape }}"
+    data-label-option="{{ 'book_preview.option' | t | escape }}"
+    data-gallery-class="aspect-video w-full rounded-card object-cover"
   >
     {% block 'heading', tag: 'h1', variant: 'lg', class: 'mb-2' %}{{ page.title | escape }}{% endblock %}
     <p class="mb-8 max-w-2xl text-on-surface-secondary">{{ 'book_preview.intro' | t }}</p>
@@ -74,13 +77,17 @@
           </div>
 
           <div data-art class="relative flex w-full flex-col overflow-hidden rounded-card border border-border bg-surface-secondary">
+            <img data-art-img hidden alt="" class="absolute inset-0 size-full object-cover">
             <div class="pointer-events-none absolute inset-y-0 left-1/2 w-px bg-border" aria-hidden="true"></div>
-            <p class="px-4 pt-3 text-xs uppercase tracking-wide text-on-surface-secondary"><span data-art-kind></span></p>
+            <p class="relative px-4 pt-3 text-xs uppercase tracking-wide text-on-surface-secondary"><span data-art-kind></span></p>
             <p data-prompt hidden class="max-h-full overflow-auto whitespace-pre-line px-4 pt-2 text-xs text-on-surface-secondary"></p>
-            <div class="mt-auto p-4">
+            <div class="relative mt-auto p-4">
               <p data-overlay class="mx-auto max-w-2xl whitespace-pre-line rounded-card bg-surface p-4 text-center font-heading text-lg leading-snug shadow-sm"></p>
             </div>
           </div>
+
+          <p data-prompt-below hidden class="whitespace-pre-line rounded-card bg-surface-secondary p-3 text-xs text-on-surface-secondary"></p>
+          <div data-gallery hidden class="grid grid-cols-2 gap-2 sm:grid-cols-3"></div>
 
           <div data-text-wrap class="flex flex-col gap-2">
             <div class="flex items-center justify-between gap-3">
