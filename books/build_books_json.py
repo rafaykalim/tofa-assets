@@ -1,0 +1,99 @@
+"""Turn the book Markdown files into books/books.json for the store preview editor. Run: python books/build_books_json.py books > books/books.json"""
+import json, re, sys, pathlib
+
+ROOT = pathlib.Path(sys.argv[1])
+LABEL = re.compile(r'^[*_]{1,2}(.+?)[*_]{0,2}:[*_]{1,2}\s*(.*)$')
+SUB = re.compile(r'^\*\*((?:Pages? [\d–-]+[^*]*|Spread \([^)]*\)[^*]*|Text page[^*]*|Full page[^*]*|Page \d+ text[^*]*|Page \d+ \(text page\)[^*]*))\*\*\s*(.*)$')
+PAGES = re.compile(r'[Pp]ages? (\d+)(?:\s*[–-]\s*(\d+))?|\((\d+)(?:\s*[–-]\s*(\d+))?\)')
+
+def clean(s):
+    s = re.sub(r'\*\*(.+?)\*\*', r'\1', s)
+    s = re.sub(r'(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?!\w)', r'\1', s)
+    return s.strip()
+
+def pages_of(label):
+    m = PAGES.search(label)
+    if not m: return None
+    a = m.group(1) or m.group(3); b = m.group(2) or m.group(4)
+    return [int(a), int(b)] if b else [int(a)]
+
+def parse(path):
+    lines = path.read_text(encoding='utf-8').splitlines()
+    book = {'id': path.stem[3:], 'group': path.parent.name, 'title': clean(lines[0].lstrip('# ')), 'meta': '', 'summary': '', 'entries': [], 'appendix': [], 'style': '', 'cast': []}
+    section = None; cur = None; mode = None; in_appendix = False; appendix_buf = None
+    def new(label, kind):
+        nonlocal cur, mode
+        cur = {'label': clean(label), 'pages': pages_of(label), 'kind': kind, 'text': [], 'alts': [], 'prompts': [], 'notes': []}
+        book['entries'].append(cur); mode = None
+    for raw in lines[1:]:
+        line = raw.rstrip()
+        if line.startswith('**Audience:**') or line.startswith('**Ages:**'):
+            book['meta'] = clean(line); continue
+        if line.startswith('**Story in one line:**'):
+            book['summary'] = clean(line.split(':**', 1)[1]); continue
+        h = re.match(r'^(#{2,3}) (.*)$', line)
+        if h:
+            title = h.group(2)
+            if in_appendix:
+                appendix_buf = {'title': clean(title), 'lines': []}; book['appendix'].append(appendix_buf); continue
+            if re.search(r'\bbank\b', title, re.I) and h.group(1) == '##':
+                in_appendix = True; appendix_buf = {'title': clean(title), 'lines': []}; book['appendix'].append(appendix_buf); cur = None; continue
+            if title.startswith('[STYLE]'): section = 'style'; cur = None; continue
+            if title.startswith('[CAST]'): section = 'cast'; cur = None; continue
+            if title.startswith(('Buyer inputs', 'Format', 'Fact rules', 'Search-spread rules', 'Production', 'Dinosaur builder', 'How photos', 'Page layout', 'Part ', 'Activity bank')):
+                section = 'skip'; cur = None; continue
+            section = 'story'
+            kind = 'bank' if re.match(r'(Spreads|Chapters) \d', title) else ('chapter' if title.startswith('Chapter') else 'page')
+            new(title, kind); continue
+        if in_appendix:
+            if line.strip() and appendix_buf is not None and line.strip() != '---': appendix_buf['lines'].append(clean(line))
+            continue
+        if section == 'style':
+            if line.strip(): book['style'] += (' ' if book['style'] else '') + clean(line)
+            continue
+        if section == 'cast':
+            if line.startswith('- '): book['cast'].append(clean(line[2:]))
+            continue
+        if section != 'story' or cur is None or not line.strip() or line.strip() == '---':
+            continue
+        s = SUB.match(line)
+        if s:
+            label = s.group(1).rstrip(':').strip()
+            parent = book['entries'][-1]['label'] if cur else ''
+            chap = cur['chapter'] if 'chapter' in cur else cur['label']
+            new(label, 'sub'); cur['chapter'] = chap
+            rest = s.group(2).strip()
+            if rest: cur['text'].append(clean(rest.strip('"')))
+            mode = 'text' if 'Text page' in label or 'text' in label.lower() and 'Full' not in label else None
+            continue
+        m = LABEL.match(line.strip())
+        if m:
+            key = m.group(1).lower(); val = clean(m.group(2))
+            if 'prompt' in key or 'panels' in key or 'layout' in key or key.startswith('📷') or 'scene' in key:
+                cur['prompts'].append(val); mode = 'prompt'
+            elif 'alternative' in key:
+                cur['alts'] += [clean(a) for a in re.split(r'\s+·\s+', val) if a.strip()]; mode = None
+            elif key in ('text', 'title (typeset)', 'title (typeset, comic logo style)', 'title (typeset on a paper label)') or key.startswith('text') or key.startswith('page ') and 'text' in key:
+                if val: cur['text'].append(val)
+                mode = 'text'
+            elif key.startswith('spot'):
+                cur['prompts'].append('Spot illustration: ' + val); mode = None
+            else:
+                cur['notes'].append(m.group(1).strip('*_ ') + ': ' + val); mode = None
+            continue
+        txt = clean(line.lstrip('- ').strip())
+        if mode == 'text' or (cur['kind'] == 'sub' and not cur['prompts']):
+            cur['text'].append(txt)
+        elif mode == 'prompt':
+            cur['prompts'].append(txt)
+        else:
+            cur['notes'].append(txt)
+    # tidy
+    for e in book['entries']:
+        e['text'] = '\n\n'.join(t for t in e['text'] if t)
+    book['entries'] = [e for e in book['entries'] if e['text'] or e['prompts'] or e['notes']]
+    book['placeholders'] = sorted(set(re.findall(r'\{([A-Za-z0-9_]+)\}', json.dumps(book['entries']))))
+    return book
+
+books = [parse(p) for p in sorted(ROOT.glob('*/*.md'))]
+json.dump({'books': books}, sys.stdout, ensure_ascii=False)
