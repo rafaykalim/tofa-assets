@@ -111,4 +111,18 @@ SAMPLES = {
 books = [parse(p) for p in sorted(ROOT.glob('*/*.md'))]
 for b in books:
     b['samples'] = SAMPLES.get(b['id'], {})
+
+# Attach the sample art (books/art/<book>/<job>.jpg) made from art-run/jobs.json, where it exists.
+ART = ROOT / 'art'
+jobs_file = ROOT / 'art-run' / 'jobs.json'
+if jobs_file.exists():
+    by_id = {b['id']: b for b in books}
+    for j in json.load(open(jobs_file, encoding='utf-8')):
+        b = by_id.get(j['book']); rel = f"art/{j['book']}/{j['id']}.jpg"
+        if not b or not (ART / j['book'] / f"{j['id']}.jpg").exists(): continue
+        if j['id'] == 'product': b['product_image'] = rel
+        elif j['id'] == 'sheet': b['sheet_image'] = rel
+        elif j['entry'] is None: continue
+        elif j['id'].startswith('b'): b['entries'][j['entry']].setdefault('images', []).append(rel)
+        else: b['entries'][j['entry']]['image'] = rel
 json.dump({'books': books}, sys.stdout, ensure_ascii=False)
