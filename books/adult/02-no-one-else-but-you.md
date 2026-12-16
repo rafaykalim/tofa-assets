@@ -1,0 +1,128 @@
+# No One Else But You, {PARTNER}
+
+**Audience:** Adult · **Genre:** Romance / Love letter · **Personalization:** High
+**Story in one line:** A love letter in book form, built around the three things the buyer loves most about their partner and the pieces of the life they've made together.
+
+## Buyer inputs
+
+| Input | Type | Used for |
+| --- | --- | --- |
+| `{PARTNER}` | Text, required | Title, story text |
+| `{BUYER}` | Text, required | Sign-off |
+| Partner and buyer avatars | Avatar builder, required | Every illustration |
+| `{Q1}` `{Q2}` `{Q3}`: three qualities | Picked from the quality bank, with an optional custom line for each, required | Spreads 3–8 |
+| `{E1}`–`{E4}`: life together | Pick up to four from the element bank, required (at least one) | Spreads 9–12 |
+| Book title | Pick one or type your own, required | Cover and page 3 |
+| Milestones | Optional | Adds a detail line to element spreads |
+| Dedication | Short text, optional | Page 3 |
+| Final photo | Image upload, optional | Page 38 |
+
+**Suggested titles:** No One Else But You, {PARTNER} · My Forever Person · Every Reason Is You · {PARTNER}, I'd Choose You Again
+
+## [STYLE]
+Celestial folk art meets vintage storybook illustration. Hand-painted gouache with mid-century 2D animation shapes and psychedelic decorative motifs: radiating suns, stylised stars, crescent moons, swirling clouds, folk-art flowers. Printed like a Risograph: visible grain, a limited palette of deep navy, burnt orange, dusty teal, cream and warm yellow, slight colour misregistration, textured paper and bold overlapping shapes. Romantic, symbolic and dreamy. Never glossy, never 3D.
+
+## [CAST]
+- `{PARTNER}`: an adult with {SKIN_TONE_P} skin, {HAIR_COLOUR_P} {HAIR_STYLE_P} hair, {EYE_COLOUR_P} eyes{GLASSES_P}{FACIAL_HAIR_P}, wearing {OUTFIT_P}.
+- `{BUYER}`: an adult with {SKIN_TONE_B} skin, {HAIR_COLOUR_B} {HAIR_STYLE_B} hair, {EYE_COLOUR_B} eyes{GLASSES_B}{FACIAL_HAIR_B}, wearing {OUTFIT_B}.
+- Draw the two as simplified folk-art figures, but always recognisable by hair, skin tone and outfit colours.
+
+---
+
+## Page 1 · Front cover
+**Title (typeset):** the chosen book title
+**Prompt:** Square cover. The couple sit together on a large crescent moon, legs dangling, against a deep navy sky filled with folk-art stars and a radiating orange sun on the horizon. Swirling cream clouds below. A decorative border of small stars and flowers. Leave the top third as calm navy sky for the title.
+
+## Page 2 · Inside front cover
+**Prompt:** Seamless Risograph endpaper on cream: navy and orange stars, tiny crescent moons, folk-art hearts and teal leaves. No characters.
+
+## Page 3 · Title page and dedication ✎
+**Text:** {DEDICATION}. *Default if left blank:* "For {PARTNER}, from the person who gets to love you. — {BUYER}"
+**Prompt:** Small centred vignette: two hands, one from each side, reaching towards a single glowing star. Plenty of cream space around it.
+
+---
+
+### Spread 1 · pages 4–5 · The letter begins ✎
+**Text:** Dear {PARTNER}, I've tried to say this a hundred ways. So I made you a book instead.
+**Prompt:** {BUYER} sits at a little desk under a window full of stars, writing a letter. The ink lines rise off the page and drift across both pages as glowing ribbons that turn into stars, moons and tiny hearts. Calm navy sky on the right page for text.
+
+### Spread 2 · pages 6–7 · Before you ✎
+**Text:** Before you, life was fine. Good, even. Then you arrived and turned all the colours up.
+**Prompt:** Left page: a quiet, muted world in greys and pale navy, with {BUYER} walking alone. Right page: {PARTNER} appears and everything around them bursts into orange, yellow and teal: flowers bloom, the sun rises and the stars brighten. Calm sky at top for text.
+
+### Spreads 3–4 · pages 8–11 · First quality: {Q1} ✎
+Uses the quality bank entry for `{Q1}`: line A on spread 3, line B on spread 4. If the buyer adds a custom line, it replaces line B.
+
+### Spreads 5–6 · pages 12–15 · Second quality: {Q2} ✎
+Same pattern for `{Q2}`.
+
+### Spreads 7–8 · pages 16–19 · Third quality: {Q3} ✎
+Same pattern for `{Q3}`.
+
+### Spreads 9–12 · pages 20–27 · Our life together ✎
+One spread for each chosen element from the element bank, `{E1}` to `{E4}`. If fewer than four are chosen, fill the empty spreads in this order: Little everyday moments, Our future dreams, Our favourite activities, Our home.
+
+### Spread 13 · pages 28–29 · Ups and downs ✎
+**Text:** We'll have our ups and downs. We've had some already. But on every single one of them, I will always choose you.
+**Prompt:** The couple row a small boat together across a stylised folk-art sea. Big waves curl on the left under a stormy navy sky; calm water lies on the right under a rising orange sun. Both hold the oars together. Calm sky on the right for text.
+
+### Spread 14 · pages 30–31 · Ordinary, extraordinary ✎
+**Text:** You make ordinary moments feel extraordinary: a Tuesday night, a grocery run, a cup of tea. With you, nothing is ever just ordinary.
+**Prompt:** An everyday kitchen drawn in folk-art style, but magical: the couple share tea at a small table while flowers grow from the teapot, stars hang from the ceiling lamp and the window shows a crescent moon winking. Calm wall area at top for text.
+
+### Spread 15 · pages 32–33 · Wherever life takes us ✎
+**Text:** No matter where life takes us, near or far, simple or wild, I want to experience it with you.
+**Prompt:** The couple walk hand in hand along a winding folk-art road that crosses both pages, passing mountains, a city skyline, a seaside and a field of flowers, with a radiating sun ahead. Calm sky at top for text.
+
+### Spread 16 · pages 34–35 · My forever person ✎
+**Text:** You are my forever person. There is no one else I would rather share this life with.
+**Prompt:** The couple stand facing each other in the centre of a huge mandala of stars, moons, suns and flowers that radiates out across both pages, keeping faces clear of the fold. Navy and orange dominant. Calm band at the bottom for text.
+
+### Spread 17 · pages 36–37 · No one else but you ✎
+**Text:** So here it is, in ink and stars: it's you, {PARTNER}. It has always been you. No one else but you.
+**Prompt:** The couple lie side by side on a hill looking up at the night sky, where the stars join into a big constellation shaped like two figures holding hands. Fireflies and folk-art flowers in the grass. Calm sky for text.
+
+## Page 38 · Closing photo ✎
+**Text:** "All my love, always. — {BUYER}"
+**Layout:** The buyer's photo inside a round frame with a folk-art border of stars and petals. With no photo: two crescent moons facing each other, forming a heart.
+
+## Page 39 · Inside back cover
+Same endpaper as page 2.
+
+## Page 40 · Back cover
+**Prompt:** Square. A single radiating folk-art sun with a small heart at its centre, on navy. A clean band at the bottom for the logo.
+
+---
+
+## Quality bank (spreads 3–8)
+Each quality has two lines (A and B) and a visual motif. The A spread shows the motif as a big symbolic scene; the B spread shows the couple in a moment that proves it.
+
+| Quality | Line A | Line B | Spread A scene | Spread B scene |
+| --- | --- | --- | --- | --- |
+| Kindness | "You are the kindest person I know. You give it away like it costs nothing." | "I've watched you help strangers, friends and me, without ever keeping score." | {PARTNER} scatters glowing seeds that grow into flowers wherever they walk | {PARTNER} handing an umbrella to a stranger in the rain while {BUYER} watches, smitten |
+| Sense of humour | "You make me laugh harder than anyone, the kind of laughing where I can't breathe." | "Even on bad days, you find the one thing that makes me smile." | The couple laughing so hard their laughter turns into bubbles and stars floating upward | {PARTNER} pulling a silly face to cheer up a glum {BUYER} under a small rain cloud that is breaking apart |
+| Intelligence | "Your mind amazes me. I could listen to you think out loud forever." | "You see the world in ways I never would have on my own." | {PARTNER}'s head ringed by orbiting planets, books and constellations | The couple lying on a rug, {PARTNER} pointing at a star map on the ceiling |
+| Ambition | "You chase big things, and I love watching you catch them." | "Whatever you're reaching for next, I'll be right there cheering." | {PARTNER} climbing a ladder towards a huge golden star | {BUYER} at the foot of a mountain waving a little flag while {PARTNER} reaches the summit |
+| Creativity | "You make beautiful things out of nothing." | "The world is more colourful because you're in it, and so am I." | {PARTNER} painting a sky, with each brushstroke becoming real clouds and birds | {PARTNER} painting colour onto {BUYER}'s grey outline, bringing them to life |
+| Patience | "You are patient with the world and patient with me, even when I don't deserve it." | "You wait for me, every time. I hope you know I notice." | {PARTNER} sitting calmly beneath a tree as the seasons turn around them | {PARTNER} holding the door at the top of stairs while {BUYER} hurries up with arms full |
+| Generosity | "You give more than anyone I've ever met." | "Your heart is the biggest thing about you." | {PARTNER} holding out a huge glowing heart that showers small hearts over a crowd | {PARTNER} sharing the last slice of cake with {BUYER} |
+| Confidence | "You walk into a room like you belong there, and it makes me braver too." | "Standing next to you, I feel like I can do anything." | {PARTNER} striding forward with a cape of stars behind them | The couple stepping off a cliff edge together onto a bridge of stars appearing under their feet |
+| Thoughtfulness | "You remember the small things: the way I take my tea, the songs I love." | "You make me feel seen in a hundred quiet ways." | Small floating memory bubbles around {PARTNER}: a teacup, a music note, a flower | {PARTNER} leaving a little note and a flower on {BUYER}'s pillow |
+| Adventurousness | "You turn every day into an adventure." | "With you, I've said yes to things I never thought I would." | {PARTNER} at the helm of a folk-art hot air balloon | The couple jumping into a lake together from a dock |
+| The way you make me feel | "When I'm with you, I feel at home, wherever we are." | "You make me feel safe, seen and wonderfully, completely loved." | {BUYER} wrapped in a glowing blanket of stars held by {PARTNER} | The couple hugging at the centre of a blooming flower |
+| The way you treat people | "You treat everyone like they matter, because to you they do." | "It's one of the things I love most, and it makes me want to be better." | {PARTNER} surrounded by friends and family in simple folk-art silhouettes, all glowing | {PARTNER} kneeling to talk with a small child or an elderly neighbour |
+| Custom | The buyer's own line (max 120 characters) | The buyer's own line, or the generic "It's one of the countless reasons I love you." | Motif chosen from the nearest tag: warmth, strength, fun, mind or heart | A generic close moment: the couple holding hands under a big moon |
+
+## Element bank (spreads 9–12)
+
+| Element | Text | Scene |
+| --- | --- | --- |
+| How we first met | "I still remember the first time I saw you. I didn't know it yet, but everything was about to change." (+ `{MILESTONE: where we met}` if given) | Two folk-art paths meeting at a glowing crossroads where the couple first see each other |
+| Our favourite place | "We have a place that's ours. Every time we go back, I fall for you all over again." | The couple at a stylised viewpoint (park bench, café or beach; buyer picks) under a big sun |
+| Travelling together | "We've seen new places together, and my favourite view is always you, looking at them." | The couple on a winding map with a little plane, train and boat, landmarks drawn as folk-art icons |
+| Our favourite activities | "Hiking, cooking, dancing badly in the kitchen: anything is better when it's with you." | A wheel of small vignettes of the couple doing activities around a central sun |
+| Our funniest memories | "We have stories nobody else would understand. That's my favourite kind." | The couple doubled over laughing inside a giant speech bubble full of stars |
+| Our home | "Our home isn't the walls or the furniture. It's the two of us inside it." | A cosy folk-art house with glowing windows, the couple visible inside, cut away like a dollhouse |
+| Our pets | "And of course our family wouldn't be complete without {PET_NAME}." | The couple on a sofa with their pet (pet avatar) curled between them |
+| Our future dreams | "I can't wait for everything still ahead of us." | The couple looking through a telescope at a sky full of future scenes in little moons |
+| Little everyday moments | "Morning coffee. Your hand finding mine. The way you say my name. These are my favourite things." | A grid of small, simple vignettes framed in stars: coffee, hand-holding, reading, a sleepy goodnight |
