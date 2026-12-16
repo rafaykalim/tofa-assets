@@ -137,4 +137,12 @@ if jobs_file.exists():
         elif j['entry'] is None: continue
         elif j['id'].startswith('b'): b['entries'][j['entry']].setdefault('images', []).append(rel)
         else: b['entries'][j['entry']]['image'] = rel
+# Where each page's words sit on its picture (same placement in the store preview and the printed book).
+sys.path.insert(0, str(pathlib.Path(__file__).parent))
+from text_layout import layout
+for b in books:
+    for e in b['entries']:
+        if e.get('image') and e.get('text'):
+            wide = bool(e['pages'] and len(e['pages']) > 1) or 'spread' in e['label'].lower()
+            e['text_layout'] = layout(ROOT / e['image'], e['text'], wide)
 json.dump({'books': books}, sys.stdout, ensure_ascii=False)
