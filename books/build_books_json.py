@@ -145,4 +145,6 @@ for b in books:
         if e.get('image') and e.get('text'):
             wide = bool(e['pages'] and len(e['pages']) > 1) or 'spread' in e['label'].lower()
             e['text_layout'] = layout(ROOT / e['image'], e['text'], wide)
+from preview_extras import enrich
+enrich(books)
 json.dump({'books': books}, sys.stdout, ensure_ascii=False)
