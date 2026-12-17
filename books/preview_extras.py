@@ -72,7 +72,7 @@ def _interest_bank(book):
         m = re.match(r'^([A-Z][A-Za-z ]+): \(1\) (.*)$', line)
         if not m:
             continue
-        facts = re.split(r'\s*\(\d\)\s*', '(1) ' + m.group(2))
+        facts = re.split(r'\s*\(\d+\)\s*', '(1) ' + m.group(2))
         facts = [f for f in facts if f]
         last = re.split(r'\s*Record fallback:\s*', facts[-1])
         facts[-1] = last[0]
