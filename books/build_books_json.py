@@ -40,7 +40,7 @@ def parse(path):
                 in_appendix = True; appendix_buf = {'title': clean(title), 'lines': []}; book['appendix'].append(appendix_buf); cur = None; continue
             if title.startswith('[STYLE]'): section = 'style'; cur = None; continue
             if title.startswith('[CAST]'): section = 'cast'; cur = None; continue
-            if title.startswith(('Buyer inputs', 'Format', 'Fact rules', 'Search-spread rules', 'Production', 'Dinosaur builder', 'How photos', 'Page layout', 'Part ', 'Activity bank')):
+            if title.startswith(('Buyer inputs', 'How the writing works', 'Format', 'Fact rules', 'Search-spread rules', 'Production', 'Dinosaur builder', 'How photos', 'Page layout', 'Part ', 'Activity bank')):
                 section = 'skip'; cur = None; continue
             section = 'story'
             kind = 'bank' if re.match(r'(Spreads|Chapters) \d', title) else ('chapter' if title.startswith('Chapter') else 'page')
@@ -113,12 +113,12 @@ ART_NAMES = {
   'christmas-past-present-future': {'NAME_1': 'Sam', 'NAME_2': 'Alex'}, 'no-one-else-but-you': {'PARTNER': 'Sam', 'BUYER': 'Alex'},
   'the-story-of-our-life': {'PARTNER': 'Sam', 'BUYER': 'Alex'}, 'goodnight': {'NAME': 'Mia'}, 'mighty-o-raptor': {'D1': 'Leo', 'D2': 'Zara', 'D3': 'Max'},
   'beanstalk': {'NAME': 'Omar'}, 'journey-through-the-universe': {'NAME': 'Priya'}, 'book-of-trivia': {'NAME': 'Noah'},
-  'giant-steps': {'NAME': 'Amara', 'GIANT_WORD': 'Girl'}, 'the-great-x': {'NAME': 'Ethan', 'ALIAS': 'Captain Ethan'},
+  'giant-steps': {'NAME': 'Amara', 'GIANT_WORD': 'Girl'}, 'look-what-i-can-do': {'NAME': 'Mia', 'INITIAL': 'M', 'GROWNUP': 'Mummy', 'TOY': 'Teddy', 'PET_NAME': 'Biscuit'}, 'the-great-x': {'NAME': 'Ethan', 'ALIAS': 'Captain Ethan'},
   'academy-of-extraordinary-things': {'NAME': 'Leila'}, 'little-explorer-and-the-secret-world': {'NAME': 'Yusuf'},
   'night-the-stars-went-missing': {'NAME': 'Hana'}, 'atlas-of-forgotten-worlds': {'NAME': 'Zayn', 'GRANDPARENT': 'Nani'},
   'guardians-of-the-hidden-kingdom': {'NAME': 'Maya'}, 'last-hour-of-tomorrow': {'NAME': 'Ben', 'COMPANION_NAME': 'Juno'},
 }
-ART_PRONOUN = {'goodnight': 'she', 'journey-through-the-universe': 'she', 'giant-steps': 'she', 'academy-of-extraordinary-things': 'she', 'night-the-stars-went-missing': 'she', 'guardians-of-the-hidden-kingdom': 'she'}
+ART_PRONOUN = {'goodnight': 'she', 'journey-through-the-universe': 'she', 'giant-steps': 'she', 'academy-of-extraordinary-things': 'she', 'night-the-stars-went-missing': 'she', 'guardians-of-the-hidden-kingdom': 'she', 'look-what-i-can-do': 'she'}
 books = [parse(p) for p in sorted(ROOT.glob('*/*.md')) if p.parent.name != 'reference']
 for b in books:
     b['samples'] = {**SAMPLES.get(b['id'], {}), **ART_NAMES.get(b['id'], {})}
