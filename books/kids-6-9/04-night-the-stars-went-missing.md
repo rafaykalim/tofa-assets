@@ -1,7 +1,10 @@
-# {NAME} and the Night the Stars Went Missing
+# {NAME} and Peter Pan
 
-**Ages:** 6–9 · **Genre:** Fantasy / imagination · **Personalization:** Medium–High
-**Story in one line:** One night every star vanishes. A little moon called Luma takes {NAME} across the universe to find the five stars that hold up the night: Kindness, Courage, Friendship, Curiosity and Imagination.
+**Ages:** 6–9 · **Genre:** Classic adventure / fantasy · **Personalization:** Medium
+**Story in one line:** A boy who never grows up comes back to {NAME}'s window for his lost shadow, teaches {NAME} to fly, and takes {them} "second to the right, and straight on till morning" to Neverland: the Lost Boys, the mermaids, a fairy who needs the reader's help, and a showdown with Captain Hook and the ticking crocodile.
+**Adapted from:** *Peter and Wendy* (*Peter Pan*) by J. M. Barrie (1911), public domain in Canada and the US, with {NAME} in Wendy's place. See books/reference/kids-6-9--04-night-the-stars-went-missing--peter-pan.md. Kept: the shadow sewn back on, the thimble, how fairies began, "lovely wonderful thoughts", "second to the right", the Lost Boys, the mermaids, Hook and the ticking crocodile, "If you believe, clap your hands!", and Peter's spring-cleaning visits. Left out: Barrie's chapter about the island's "redskins". Softened: nobody dies, and the crocodile only chases Hook away. Draw from Barrie's book only, never from any film.
+**UK note:** Great Ormond Street Hospital holds special rights to *Peter Pan* in the UK. For UK customers, sell the Velveteen Rabbit book instead (see books/reference/).
+**Store note:** this replaces "{NAME} and the Night the Stars Went Missing"; the product title in Shopify changes when this goes live.
 
 ## Buyer inputs
 
@@ -9,110 +12,113 @@
 | --- | --- | --- |
 | `{NAME}` | Text, required | Title, story |
 | Child avatar | Avatar builder, required | Every illustration |
-| `{SPACE_OBJECT}`: favourite planet or space object | Saturn / Mars / Jupiter / a comet / a nebula / a black hole, optional (default Saturn) | Spread 13 |
-| `{ANIMAL}`: favourite animal | Picked from a list, optional (default: a fox) | The star-animal on spread 9 |
-| `{COMPANION}` | Pet or toy, optional | Travels in {NAME}'s pocket from spread 3 |
 | Dedication | Short text, optional | Page 3 |
 | Final photo | Image upload, optional | Page 38 |
 
 ## [STYLE]
-Dreamy celestial folk art. Deep midnight-blue backgrounds. Hand-painted gouache characters with soft grain. Glowing stars with gentle halos, crescent moons, folk-art planets with patterns, swirling nebulae. Accents of burnt orange, teal and gold, with whimsical mid-century animation influences (simple shapes, elegant curves). Magical, romantic and dreamlike, never scary, even in the dark.
+Dreamy Edwardian storybook. Hand-painted gouache with soft grain and fine ink lines. London nights in deep midnight blue with warm amber windows; Neverland in rich jungle greens, turquoise lagoons and sunset golds. Glowing fairy light, starry skies, moonlit sails. Magical and adventurous, never scary: the pirates are silly and the crocodile is more funny than fierce.
 
 ## [CAST]
-- `{NAME}`: a {AGE}-year-old with {SKIN_TONE} skin, {HAIR_COLOUR} {HAIR_STYLE} hair, {EYE_COLOUR} eyes{GLASSES}, wearing navy pyjamas with little gold stars, a long orange scarf and slippers.
-- **Luma:** a small, round, friendly moon about the size of a beach ball, pale cream with soft craters like freckles, rosy cheeks, two sleepy kind eyes and a little nightcap. Glows softly. Floats.
-- **The five stars:** five small five-pointed stars with faces, each glowing a different colour: Kindness (warm pink), Courage (orange), Friendship (teal), Curiosity (gold), Imagination (violet).
+- `{NAME}`: a {AGE}-year-old with {SKIN_TONE} skin, {HAIR_COLOUR} {HAIR_STYLE} hair, {EYE_COLOUR} eyes{GLASSES}, wearing a long white nightgown or pyjamas with a blue ribbon, barefoot.
+- **Peter Pan:** a boy of about ten with messy hair and all his baby teeth, dressed in a tunic of skeleton leaves, with a little pipe on a cord. Cocky, brave, forgetful and very funny.
+- **Tinker Bell:** a tiny fairy who is mostly a glowing ball of golden light, with gauzy wings. Her voice is a tinkle of bells.
+- **Nana:** the family's big, sensible Newfoundland dog, who works as {NAME}'s nursemaid.
+- **Mother:** warm and lovely, in an evening dress. Shown softly.
+- **The Lost Boys:** six scruffy little boys dressed in the skins of bears, each with a different hat.
+- **Captain James Hook:** tall and elegant, with long black curls, a fancy red coat, a huge feathered hat and an iron hook for a right hand. More vain and ridiculous than scary.
+- **Smee:** Hook's round, kindly, bumbling bo'sun in a striped shirt and glasses.
+- **The crocodile:** a big green crocodile with a cheerful grin and a clock inside it that goes *tick tick tick*.
+- **The mermaids:** sunbathing on Marooners' Rock, with shimmering tails, combing their hair.
 
 ---
 
 ## Page 1 · Front cover
-**Title (typeset):** {NAME} and the Night the Stars Went Missing
-**Prompt:** Square. {NAME} in starry pyjamas and an orange scarf rides on top of Luma the little moon, soaring through a deep blue sky that is completely empty of stars except for five tiny coloured glows in the distance. A sleeping town far below. Calm upper sky for the title.
+**Title (typeset):** {NAME} and Peter Pan
+**Prompt:** Square. {NAME} and Peter Pan fly hand in hand over moonlit London rooftops towards a bright second star, Tinker Bell's light streaking ahead of them. Far away, the island of Neverland floats on a silvery sea with a pirate ship in its bay. Calm upper sky for the title.
 
 ## Page 2 · Inside front cover
-**Prompt:** Endpaper: midnight blue with a folk-art pattern of tiny stars, moons, planets and comets in gold, orange and teal.
+**Prompt:** Endpaper: an old hand-drawn map of Neverland on parchment, with a lagoon, a pirate ship, a hollow tree, a mermaids' rock and a crocodile, labels left blank, plus a tiny thimble and an acorn button in a corner.
 
 ## Page 3 · Dedication ✎
-**Text:** {DEDICATION}. *Default:* "For {NAME}, the brightest star in our sky."
-**Prompt:** A small vignette of a single glowing star held in a cupped hand.
+**Text:** {DEDICATION}. *Default:* "For {NAME}. Grow up as slowly as you like."
+**Prompt:** A small vignette: a silver thimble beside an acorn on a windowsill, a speck of fairy light above them.
 
 ---
 
-### Spread 1 · pages 4–5 · Every night
-**Text:** Every night before bed, {NAME} counted the stars. {They} never got to the end, because there were too many. That was {their} favourite part.
-**Prompt:** {NAME} at a bedroom window seat in pyjamas, pointing up at a sky crowded with stars above a sleepy town of rooftops. Calm sky for text.
+### Spread 1 · pages 4–5 · All children, except one
+**Text:** *All children, except one, grow up.* This is the story of the one who didn't, and of {NAME}, who met him. {NAME} lived in a tall house in London, with a mother who told the best bedtime stories and a big, sensible dog called Nana, who was also the nursemaid. And every night, without anyone knowing, a boy came to listen to the stories at the window.
+**Prompt:** A cosy Edwardian nursery at night: Mother reading to {NAME} in bed, Nana the Newfoundland with a nurse's cap folding clothes, and outside the window, just visible, a boy's face peeping in from the dark. Calm wall for text.
 
-### Spread 2 · pages 6–7 · Missing
-**Text:** But one night, {NAME} looked up and gasped. The sky was empty. Not one star. Not even a tiny one. Just dark, dark blue, all the way to the edge of the world.
-**Prompt:** The same view, but the sky is completely empty and dark blue. {NAME} presses both hands against the window, eyes wide. The town below looks dim and sad. Calm sky for text.
+### Spread 2 · pages 6–7 · The shadow
+**Text:** One night, Nana saw the boy at the window and sprang at it. The boy got away, but the window slammed shut on his shadow and caught it! Mother rolled the shadow up very carefully and put it away in a drawer. "He'll be back for it," she said. "You'll see."
+**Prompt:** The nursery window slamming shut, a boy-shaped shadow caught in it and fluttering. Nana barks at the window; Mother holds the floppy shadow up like a piece of grey cloth, looking puzzled. Calm wall for text.
 
-### Spread 3 · pages 8–9 · A visitor
-**Text:** Tap, tap, tap. Something was knocking on the window. It was a small, round moon in a nightcap. "Hello," it yawned. "I'm Luma. The stars have scattered across the universe, and I can't find them alone. Will you help me?"
-**Prompt:** Luma the little moon floats outside the window, glowing softly and tapping on the glass. {NAME} opens the window in surprise, the curtains blowing. Calm sky for text.
+### Spread 3 · pages 8–9 · Peter
+**Text:** A week later, a little ball of light zoomed in through the window, followed by a boy dressed in leaves. "Where's my shadow?" He found it in the drawer and tried to stick it back on with soap. It didn't work. He sat on the floor and cried. "Don't cry," said {NAME}, sitting up. "I'll sew it on for you." So {NAME} fetched a needle and thread, and sewed Peter Pan's shadow back on.
+**Prompt:** Night, moonlight through the window. Peter Pan sits on the floor while {NAME}, kneeling, sews the shadow onto the soles of his feet with a big needle and thread. Tinker Bell glows impatiently on the mantelpiece; the open drawer spills clothes. Calm wall for text.
 
-### Spread 4 · pages 10–11 · Up and away
-**Text:** {NAME} wrapped {their} scarf twice around {their} neck, climbed onto Luma, and held on tight. WHOOSH! Up past the rooftops, up past the clouds, up into the big, quiet dark.
-**Prompt:** {NAME} rides on Luma, soaring up from the bedroom window over rooftops and through the clouds, scarf streaming behind. Calm sky for text.
+### Spread 4 · pages 10–11 · A thimble
+**Text:** "I'll give you a kiss if you like," said {NAME}. Peter held out his hand, because he didn't know what a kiss was. So {NAME} gave him a thimble instead. Then Peter told {NAME} a secret: *"When the first baby laughed for the first time, its laugh broke into a thousand pieces, and they all went skipping about, and that was the beginning of fairies."* "Is there a fairy here?" "Yes. That's Tink," said Peter. Tinker Bell tinkled crossly.
+**Prompt:** {NAME} drops a silver thimble into Peter's outstretched palm; Peter looks at it as if it were treasure. Around them, tiny sparkling motes like scattered laughter drift in the air, and Tinker Bell glows red with jealousy on the bedpost. Calm wall for text.
 
-### Spread 5 · pages 12–13 · Why they left
-**Text:** "Why did the stars leave?" asked {NAME}. Luma looked sad. "Each star holds up something good in the world. When people forget about those things, the stars get lonely, and they wander off."
-**Prompt:** {NAME} and Luma float in quiet deep space, Luma's face thoughtful. In the dark around them, five faint coloured trails swirl off in different directions. Calm space for text.
+### Spread 5 · pages 12–13 · Lovely wonderful thoughts
+**Text:** "Come with me to Neverland," said Peter. "There are mermaids, and pirates, and the Lost Boys need someone to tell them stories." "But I can't fly!" "I'll teach you," said Peter. *"You just think lovely wonderful thoughts, and they lift you up in the air."* A little fairy dust helped too. {NAME} thought of birthday cake, and kittens, and snow days, and... floated right off the bed!
+**Prompt:** {NAME} floating up off the bed in surprise, arms out, a sprinkle of golden fairy dust around {them}, while Peter hovers upside down, laughing, and Tink shakes dust from her wings. Nana watches with her jaw dropped. Calm area for text.
 
-### Spread 6 · pages 14–15 · The Kindness star
-**Text:** The first star was hiding on a little planet covered in flowers, crying pink tears. "Nobody's been kind in ages," it sniffled. So {NAME} did something kind: {they} sat down and listened. The star stopped crying and glowed brighter. "Thank you," it said. "That's all it takes."
-**Prompt:** A tiny round planet covered in folk-art flowers. A small pink star with a teary face sits on it. {NAME} sits beside it, listening, a hand on its point. Luma hovers nearby. Calm space for text.
+### Spread 6 · pages 14–15 · Second to the right
+**Text:** Out of the window they flew, over the chimney pots and the clock towers and the river, with Tinker Bell lighting the way. "Which way is Neverland?" asked {NAME}. *"Second to the right,"* said Peter, *"and then straight on till morning."*
+**Prompt:** A soaring night view over London: {NAME}, Peter and Tink's light fly over rooftops, chimneys and a great clock tower, following a sky full of stars, one shining brighter than the rest. Calm sky for text.
 
-### Spread 7 · pages 16–17 · The Courage star
-**Text:** The second star was stuck at the bottom of a deep, dark crater on a stormy planet. "I'm scared to climb out," it whispered. {NAME} was scared too. But {they} climbed down anyway, held out {their} hand, and said, "We'll climb together." Being brave, {NAME} learned, isn't not being scared. It's going anyway.
-**Prompt:** A stormy rocky planet with a deep crater. {NAME} climbs down the crater wall towards a glowing orange star at the bottom, hand outstretched. Folk-art lightning in the sky. Calm upper area for text.
+### Spread 7 · pages 16–17 · Neverland
+**Text:** In the morning light, there it was: Neverland, floating on a glittering sea. There was a lagoon, and a jungle, and a hill of smoke, and in the bay, a pirate ship flying a black flag. "That's the Jolly Roger," said Peter. "Captain Hook's ship. He hates me. I'm the one who cut off his hand and threw it to a crocodile."
+**Prompt:** Dawn over Neverland seen from the sky: a lush green island with a sparkling lagoon, waterfalls, a jungle and a pirate ship in the bay. {NAME} and Peter swoop down towards it. Calm sky for text.
 
-### Spread 8 · pages 18–19 · The Friendship star
-**Text:** The third star was all alone on an icy comet, spinning in circles. "I don't have anyone to play with," it said. {NAME} grinned. "You do now!" They raced the comet's tail and played tag around a ring of ice, and the teal star laughed so hard it lit up the whole comet.
-**Prompt:** An icy comet with a long shimmering tail. {NAME} and the teal star play tag along it, laughing, Luma chasing after them. Calm space for text.
+### Spread 8 · pages 18–19 · The Lost Boys
+**Text:** The Lost Boys lived underground, in a secret house you got into through hollow trees. They were boys who had fallen out of their prams when nobody was looking, and they had never heard a proper bedtime story. "Will you tell us one?" they begged. So every night, {NAME} told them stories, and tucked them in, and they all agreed it was the best thing that had ever happened to them.
+**Prompt:** The cosy home under the ground: tree roots for walls, a big bed for all the boys, a fire, mushrooms for stools. Six scruffy Lost Boys in bearskins sit in a circle, spellbound, while {NAME} tells a story with big gestures and Peter plays his pipe. Calm area for text.
 
-### Spread 9 · pages 20–21 · The constellation of {ANIMAL}
-**Text:** On the way to the next star, they met a whole constellation shaped like a {ANIMAL}, made of a few faint dots of light. "Have you seen the others?" asked {NAME}. The {ANIMAL} pointed its starry nose towards a swirling cloud of colour. "Follow the curiosity," it said.
-**Prompt:** A large constellation in the shape of a {ANIMAL}, drawn as glowing dots joined by faint gold lines, turning its head to point towards a colourful nebula. {NAME} and Luma float before it, small and amazed. Calm space for text.
+### Spread 9 · pages 20–21 · The Mermaids' Lagoon
+**Text:** On sunny days, they went to the Mermaids' Lagoon, where the mermaids combed their hair on Marooners' Rock and splashed anyone who came too close. They played games with rainbow-coloured bubbles, and Peter crowed like a rooster, because he was so pleased with himself.
+**Prompt:** A dazzling turquoise lagoon. Mermaids with shimmering tails lounge on a big flat rock, splashing the Lost Boys with their tails; {NAME} and Peter bat huge rainbow bubbles to each other. Calm sky for text.
 
-### Spread 10 · pages 22–23 · The Curiosity star
-**Text:** Inside the nebula, everything was questions: Why is the sky blue? Where do dreams go? What's inside a black hole? The gold star was zooming from one question to the next, too busy to go home. "Can you help me find just one answer?" it asked. "I'll try," said {NAME}. "But the best part is the asking."
-**Prompt:** A swirling nebula in orange, teal and violet, full of floating glowing question-mark shapes (no text). A gold star zooms through it while {NAME} reaches out to catch one. Calm area for text.
+### Spread 10 · pages 22–23 · Captain Hook
+**Text:** But on the Jolly Roger, Captain Hook was plotting. He was very elegant, and very vain, and very, very afraid of one thing: the crocodile that had swallowed his hand, and liked it so much that it followed him everywhere, hoping for the rest of him. Luckily, it had also swallowed a clock, which went *tick tick tick*, so Hook always heard it coming.
+**Prompt:** The deck of the Jolly Roger at sunset: Captain Hook in his huge feathered hat and red coat, twirling his curls and polishing his hook, while round little Smee mops the deck. In the water below, a grinning crocodile pops up, a clock face showing on its tummy. Calm sky for text.
 
-### Spread 11 · pages 24–25 · The Imagination star
-**Text:** The last star was the hardest to find, because it kept changing shape: a whale, a castle, a dragon made of light. "I'm Imagination," it giggled. "Catch me if you can!" So {NAME} closed {their} eyes and imagined a net made of rainbows, and there it was, in {their} hands.
-**Prompt:** A violet star transforming into shapes (a whale of light, a castle, a dragon) as it races through space. {NAME}, eyes closed and smiling, holds out a net of rainbow light that the star tumbles into. Calm area for text.
+### Spread 11 · pages 24–25 · Captured!
+**Text:** One night, while Peter was out, the pirates crept up to the hollow trees and captured {NAME} and all the Lost Boys! They carried them to the Jolly Roger and tied them to the mast. Worse still, Hook had trapped Tinker Bell in a lantern, and her light was getting fainter, and fainter, and fainter...
+**Prompt:** Moonlit deck of the Jolly Roger. {NAME} and the Lost Boys tied in a bundle to the mast with rope; silly-looking pirates dance a jig; Hook holds up a lantern in which Tink's light is very dim. Calm sky for text.
 
-### Spread 12 · pages 26–27 · Five stars
-**Text:** Kindness. Courage. Friendship. Curiosity. Imagination. Five stars, glowing in {NAME}'s arms. "There are still millions more out there," said Luma. "But the others follow these five. Bring them home, and the rest will come."
-**Prompt:** {NAME} on Luma, cradling five glowing stars (pink, orange, teal, gold, violet) like a bouquet, faces lit by their colours. Calm space for text.
+### Spread 12 · pages 26–27 · Do you believe in fairies?
+**Text:** Peter found Tink's lantern and smashed it open, but her light was almost gone. "Fairies need children to believe in them," Peter whispered. Then he turned and looked straight out of the book, at YOU. *"If you believe,"* he shouted, *"clap your hands; don't let Tink die!"* (Go on. Clap!) And all over the world, children clapped... and Tink's light grew brighter, and brighter, and BRIGHTER!
+**Prompt:** Peter kneeling on the deck in the moonlight, cupping a very faint Tinker Bell in his hands, looking straight out at the reader with pleading eyes. Around the edges of the page, faint golden handprint-shaped sparkles, as if from clapping hands. Calm area for text.
 
-### Spread 13 · pages 28–29 · The long way home ✎
-**Text:** On the way home, they flew past {SPACE_OBJECT_LINE}. {NAME} waved. Luma yawned. It had been a very long night.
-**Prompt:** {NAME} and Luma fly past {SPACE_OBJECT} (see bank), the five stars trailing behind like a kite tail. Calm space for text.
-**Space object bank:** Saturn: "Saturn, spinning its rings like a hula hoop" · Mars: "Mars, red and dusty, with a little rover waving its arm" · Jupiter: "Jupiter and its giant red storm, swirling like a lollipop" · A comet: "a comet zooming by so fast its tail sparkled for a whole minute" · A nebula: "a nebula shaped exactly like a sleepy cat" · A black hole: "a black hole, from a very safe distance, swirling like water down a drain"
+### Spread 13 · pages 28–29 · Hook or me this time
+**Text:** "Hook or me this time!" cried Peter, and he leapt onto the deck. What a fight! Swords clashed, the Lost Boys broke free, {NAME} untied the ropes, and Tink zoomed about pinching pirates' noses. Then, over the noise, came a sound: *tick tick tick tick...* Hook went pale.
+**Prompt:** A dramatic single spread: Peter and Hook duelling on the rigging under a huge moon, Lost Boys swinging on ropes, {NAME} freeing the last boy from the mast, pirates tumbling overboard, Tink's light zipping between them, and in the water below, the crocodile grinning, its clock ticking. Keep the faces clear of the fold.
 
-### Spread 14 · pages 30–31 · Back to the sky
-**Text:** High above {NAME}'s town, {NAME} lifted each star and placed it gently back in the sky. One. Two. Three. Four. Five.
-**Prompt:** {NAME} stands on Luma above the sleeping town, reaching up to set the last glowing star into place among four others in the dark sky. Calm sky for text.
+### Spread 14 · pages 30–31 · Tick tick tick
+**Text:** "The crocodile!" Captain Hook leapt overboard with a great SPLASH and swam away as fast as his fancy coat would let him, with the crocodile ticking along behind him. And as far as anyone knows, it is chasing him still. The pirates rowed off after them, and the Jolly Roger belonged to Peter Pan.
+**Prompt:** Comic chase across the moonlit sea: Hook swimming frantically, hat floating behind him, the grinning crocodile paddling after him, Smee and the pirates rowing a little boat the other way. On deck, {NAME}, Peter and the Lost Boys cheer. Calm sky for text.
 
-### Spread 15 · pages 32–33 · The sky comes back
-**Text:** For a moment, nothing happened. Then: twinkle. Twinkle, twinkle. TWINKLE! One by one, then a hundred at a time, then all at once, the stars came home, until the whole sky was full again.
-**Prompt:** A spectacular sky filling with thousands of stars bursting into light around the five coloured ones. {NAME} and Luma watch, delighted, as the town below lights up. Calm area for text.
+### Spread 15 · pages 32–33 · Home
+**Text:** "Captain Pan" put on Hook's hat (it was far too big) and sailed the Jolly Roger up into the sky and all the way to London. At {NAME}'s house, the nursery window was open, as it had been every night, because Mother never stopped hoping. {NAME} flew in, and was in her arms before she could even cry out. And the Lost Boys? Mother looked at them all and said, "Of course you'll stay." They had a home at last.
+**Prompt:** The pirate ship floating in the night sky beside {NAME}'s house, Lost Boys climbing in through the open nursery window. Inside, Mother hugs {NAME} tightly while Nana wags her tail. Calm sky for text.
 
-### Spread 16 · pages 34–35 · Goodnight, Luma
-**Text:** Luma brought {NAME} back to {their} window. "Will you come back?" asked {NAME}. "Every night," said Luma, rising up into the sky, where she belonged. "Just look up."
-**Prompt:** {NAME} climbs back through the bedroom window while Luma floats up, growing into the real moon in the sky. Calm sky for text.
+### Spread 16 · pages 34–35 · Peter at the window
+**Text:** "You can stay too," said Mother. But Peter shook his head. "Would you send me to school? And then to an office? Then I'd grow up." He backed away to the window. *"I want always to be a little boy and to have fun."* So he promised to come back every spring, to take {NAME} to Neverland for the spring cleaning.
+**Prompt:** Peter perched on the nursery windowsill in the moonlight, half in and half out, Tinker Bell glowing at his shoulder. {NAME} stands at the window, holding the acorn button Peter has given {them}. Calm sky for text.
 
-### Spread 17 · pages 36–37 · Too many to count
-**Text:** {NAME} curled up in bed and tried to count the stars again. {They} never got to the end. But now {they} knew five of them by name. And if {they} looked very closely, one of them winked back.
-**Prompt:** {NAME} in bed, sleepy, looking out the window at a sky full of stars and a smiling crescent moon. Five slightly brighter stars in pink, orange, teal, gold and violet; the gold one winks. Calm sky for text.
+### Spread 17 · pages 36–37 · Straight on till morning
+**Text:** And he did. Every spring, there was a tap at {NAME}'s window, and off they flew, second to the right and straight on till morning. So if you ever hear a little tap on your window at night, it might be a leaf. Or a moth. Or it might be a boy who never grew up, wondering if you'd like to fly.
+**Prompt:** Night. {NAME} asleep in bed with the window open a crack and the curtains blowing. Outside, Peter Pan floats by the glass and taps on it, Tinker Bell's light making a golden glow. One bright star shines in the sky behind him. Calm sky for text.
 
 ## Page 38 · Closing photo ✎
-**Text:** "To our star, {NAME}, who lights up every night."
-**Layout:** The buyer's photo in a circular frame with five coloured stars around it. Without a photo: Luma asleep in her nightcap.
+**Text:** "To {NAME}. Think lovely wonderful thoughts."
+**Layout:** The buyer's photo in an oval frame of leaves and stars, with a tiny Tinker Bell glow at the top. Without a photo: the thimble and the acorn button on the windowsill.
 
 ## Page 39 · Inside back cover
-Same endpaper as page 2.
+Same map endpaper as page 2.
 
 ## Page 40 · Back cover
-**Prompt:** Square. Luma asleep in a nightcap on a deep blue sky, surrounded by five coloured stars. A clean band for the logo.
+**Prompt:** Square. An open nursery window at night with the curtains blowing, and two little silhouettes flying off towards a bright star. A clean band for the logo.
