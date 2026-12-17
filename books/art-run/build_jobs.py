@@ -2,7 +2,7 @@
 import json, re, pathlib
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 BOOKS = json.load(open(ROOT / 'books.json'))['books']
-MD = {p.stem[3:]: p.read_text(encoding='utf-8') for p in ROOT.glob('*/*.md')}
+MD = {p.stem[3:]: p.read_text(encoding='utf-8') for p in ROOT.glob('*/*.md') if p.parent.name != 'reference'}
 
 RULES = ("No words, letters or numbers anywhere in the image. Keep the exact centre of the width (the book's fold) free of faces and important details. "
          "Leave a calm, uncluttered area where the scene notes say text goes. Keep every character's face, hair, skin tone and outfit identical to the attached character sheet.")
@@ -24,6 +24,7 @@ CAST = {
  'night-the-stars-went-missing': ('she', {'NAME': 'Hana', 'ANIMAL': 'fox', 'SPACE_OBJECT_LINE': 'Saturn, spinning its rings like a hula hoop'}, "Hana: a 7-year-old girl with light skin, straight black hair in a bob and dark eyes, wearing navy pyjamas with gold stars, a long orange scarf and slippers. Luma: a small round friendly moon the size of a beach ball, pale cream with freckle-like craters, rosy cheeks and a little nightcap."),
  'atlas-of-forgotten-worlds': ('he', {'NAME': 'Zayn', 'GRANDPARENT': 'Nani'}, "Zayn: a 10-year-old boy with medium brown skin, short wavy black hair and brown eyes; at home in a jumper and jeans, in the worlds in a field explorer's khaki shirt with a leather satchel, a brass compass on a cord and a green leather atlas on his back. Nani: his grandmother, with the same skin tone, silver hair in a bun, reading glasses and a cardigan with patched elbows. Captain Ffinch: a puffin with a tiny monocle."),
  'guardians-of-the-hidden-kingdom': ('she', {'NAME': 'Maya'}, "Maya: an 11-year-old girl with tan skin, long dark-brown hair in a braid and green eyes, in a ranger cloak over plain brown and cream clothes (later a cream cloak with a star clasp). Ash: a young griffin with a glowing white-gold mark on its forehead. Queen Seraphine: an elderly queen with warm brown skin, a silver circlet and a cloak of feathers. Lord Vane: a tall polished courtier in black and silver."),
+ 'look-what-i-can-do': ('she', {'NAME': 'Mia', 'AGE': '3', 'GROWNUP': 'Mummy', 'TOY': 'Teddy', 'PET_NAME': 'Biscuit', 'INITIAL': 'M', 'OUTFIT': 'yellow dungarees over a white T-shirt with little red shoes'}, "Mia: a 3-year-old girl with light brown skin, dark brown curly hair in two little puffs and big brown eyes; in the day she wears yellow dungarees over a white T-shirt and little red shoes, at night pale green pyjamas. Teddy: a small, worn, honey-coloured teddy bear with a blue ribbon. Mummy: a relaxed woman with light brown skin and dark curly hair tied up, in a cream jumper, usually shown only partly at the edge of the picture. Pip: a tiny round yellow bird. Biscuit: a fluffy ginger cat."),
  'last-hour-of-tomorrow': ('he', {'NAME': 'Ben', 'ERA': 'the 1920s'}, "Ben: an 11-year-old boy with dark brown skin, short twists and brown eyes, in a canvas jacket with many pockets, jeans and sneakers, with a chunky brass wristwatch. Juno: a tall girl with dark brown skin, short locs and a yellow raincoat with a skateboard. Professor Vey: an elderly clockmaker with pale skin, wild white hair and magnifying spectacles. Tock: a palm-sized round brass robot with one blue eye."),
 }
 
@@ -43,6 +44,7 @@ PRODUCT_SETTING = {
  'night-the-stars-went-missing': 'on a window seat at dusk with glow-in-the-dark stars on the wall',
  'atlas-of-forgotten-worlds': 'on an old desk with an antique map and a brass compass',
  'guardians-of-the-hidden-kingdom': 'on a stone windowsill with a golden feather and morning light',
+ 'look-what-i-can-do': 'on a low children\'s bookshelf in a sunny playroom beside a teddy bear and a small toy tea set',
  'last-hour-of-tomorrow': 'on a workbench next to a brass pocket watch and small gears',
 }
 
@@ -65,6 +67,7 @@ def bank_scenes(bid, md):
     if bid == 'christmas-past-present-future': return labelled(md, '## Activity bank', 'Prompt', 5)
     if bid == 'goodnight': return table_cells(md, '## Goodnight bank', ['Mommy', 'Daddy', 'Grandma', 'Grandpa', 'Favourite toy (custom name)', 'The dog (custom name)', 'The cat (custom name)'], 2)
     if bid == 'giant-steps': return labelled(md, '## Activity bank', 'Prompt', 6)
+    if bid == 'look-what-i-can-do': return labelled(md, '## Habit bank', 'Prompt', 6)
     if bid == 'journey-through-the-universe':
         a = labelled(md, '## World bank', 'Arrival prompt', 5); s = labelled(md, '## World bank', 'Search prompt', 5)
         return [x for pair in zip(a, s) for x in pair]
@@ -122,7 +125,11 @@ for b in BOOKS:
         add(f'b{k:02d}', f"{style}\n\nCharacters: {cast}\n\nScene: {fill(scene, pron, names)}\n\n{RULES}", '16:9', '1K', ['sheet', 'cover'], bank_idx)
     add('product', f"The attached image is the exact front cover of a square hardcover picture book. Show that exact cover, unchanged (same artwork, same title lettering, same colours), printed on a real 8.5 inch square hardcover book with visible spine thickness and page edges, {PRODUCT_SETTING[bid]}. A real, slightly imperfect phone photo: natural window light, realistic shadows and paper texture, shallow depth of field. No extra text, no watermark, no other readable book titles.", '1:1', '2K', ['cover'])
 
-json.dump(jobs, open(pathlib.Path(__file__).parent / 'jobs.json', 'w'), ensure_ascii=False, indent=1)
+import sys
+OUTF = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else pathlib.Path(__file__).parent / 'jobs.json'
+ONLY = sys.argv[2].split(',') if len(sys.argv) > 2 else None
+if ONLY: jobs = [j for j in jobs if j['book'] in ONLY]
+json.dump(jobs, open(OUTF, 'w'), ensure_ascii=False, indent=1)
 cost = sum(0.05 if j['size'] == '2K' else 0.034 for j in jobs)
 from collections import Counter
 print(len(jobs), 'images, est $%.2f' % cost)
