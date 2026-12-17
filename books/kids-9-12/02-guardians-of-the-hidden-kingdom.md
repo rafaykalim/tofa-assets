@@ -1,7 +1,9 @@
-# {NAME} and the Guardians of the Hidden Kingdom
+# {NAME} and the Wizard of Oz
 
-**Ages:** 9–12 · **Genre:** Fantasy / hero's journey · **Personalization:** High
-**Story in one line:** The magic protecting a hidden kingdom is failing. An unexpected hero, {NAME}, is summoned to earn the trust of four mythical guardians and learns that being worthy has nothing to do with being powerful.
+**Ages:** 9–12 · **Genre:** Classic fantasy adventure · **Personalization:** High
+**Story in one line:** A cyclone carries {NAME} and {their} faithful {CREATURE}, Ash, to the Land of Oz. To get home, {NAME} walks the yellow brick road to the Emerald City with a Scarecrow who wants brains, a Tin Woodman who wants a heart and a Lion who wants courage, and finds out that each of them already had what they were looking for, and so did {NAME}.
+**Adapted from:** *The Wonderful Wizard of Oz* by L. Frank Baum (1900), public domain. See books/reference/kids-9-12--02-guardians--the-wonderful-wizard-of-oz.md. Kept from Baum: the grey prairie, the cyclone, the Munchkins in blue, the Witch of the North's kiss, the **silver shoes** (not the film's ruby slippers, which are still under copyright), the yellow brick road, the Kalidahs, the poppy field and the field mice, the green spectacles, "Oz, the Great and Terrible", the Golden Cap and the Winged Monkeys, the bucket of water, the humbug, the bran-new brains, the silk heart, the courage in a dish, and "There is no place like home." Use only Baum's descriptions and W. W. Denslow-style looks, never the 1939 film's designs.
+**Note:** The product title and the creature option list in Shopify change at go-live. The {CREATURE} options become: little dog (default) / kitten / rabbit / fox cub / baby griffin.
 
 ## Buyer inputs
 
@@ -9,11 +11,7 @@
 | --- | --- | --- |
 | `{NAME}` | Text, required | Title, story |
 | Child avatar | Avatar builder, required | Every illustration |
-| `{OUTFIT}`: hero outfit | Ranger cloak / knight's tunic / mage robes / scout leathers, optional | Changes as the story goes on (see [CAST]) |
-| `{CREATURE}`: favourite mythical creature | Dragon / griffin / phoenix / unicorn / kirin / wolf spirit, optional (default: griffin) | {NAME}'s guardian companion, chapters 3–8 |
-| `{ABILITY}`: magical ability | Light-weaving / plant-calling / wind-speaking / healing touch / stone-shaping, optional (default: light-weaving) | Chapters 3 and 7 |
-| Other guardians | Up to 2 avatars (friends or siblings), optional | Join as apprentice guardians in chapter 6 |
-| `{R1}`–`{R4}`: region order | Forest / sea / mountains / sky, optional | Order of chapters 3–6 |
+| `{CREATURE}`: {NAME}'s pet | Little dog / kitten / rabbit / fox cub / baby griffin, optional (default: little dog) | Ash, {NAME}'s companion all the way through |
 | Dedication | Short text, optional | Page 3 |
 | Final photo | Image upload, optional | Page 38 |
 
@@ -21,186 +19,170 @@
 Same as the other 9–12 books: eight chapters of four pages (spread + text page + full page) on pages 4–35, then an epilogue spread on 36–37.
 
 ## [STYLE]
-Epic fantasy meets hand-painted storybook art, like a richly illustrated fantasy novel. Painterly gouache and oil-like textures. Sweeping landscapes, dramatic skies with god-rays and storm clouds, ancient castles and ruins. Majestic mythical creatures drawn with slightly surreal, elegant designs (elongated forms, patterned feathers and scales, glowing markings). Palette: deep forest greens, sea teals, mountain slate and snow, sky golds and dusk purples. Each guardian's region has its own dominant colour. Grand but warm, never gory.
+A classic illustrated storybook in the spirit of W. W. Denslow's 1900 drawings, painted in rich gouache. Kansas is drawn in greys and dusty browns; Oz bursts into saturated colour, with each country in its own colour: the Munchkin country blue, the Emerald City green, the Winkie country yellow and the Quadling country red. The yellow brick road is a warm golden thread through every Oz picture. Friendly, rounded characters, sweeping landscapes, never gory. Never use designs, costumes or colours from the 1939 film.
 
 ## [CAST]
-- `{NAME}`: a {AGE}-year-old with {SKIN_TONE} skin, {HAIR_COLOUR} {HAIR_STYLE} hair, {EYE_COLOUR} eyes{GLASSES}.
-  - Chapter 1: everyday clothes.
-  - Chapters 2–4: {OUTFIT} in plain brown and cream.
-  - Chapters 5–6: the same outfit with a guardian's sash in four colours, one per guardian earned.
-  - Chapters 7–8: a simple cream cloak with a small glowing four-pointed star clasp.
-- **Ash:** {NAME}'s guardian companion, a young {CREATURE} about the size of a large dog at first, growing to horse-size by chapter 7. It has a glowing white-gold marking on its forehead.
-- **Queen Seraphine:** the kingdom's elderly queen. Warm brown skin, a simple silver circlet, a cloak of sewn feathers and a walking staff of white wood.
-- **The four guardians:**
-  - **Thornhart:** a great stag of the forest, with antlers that grow flowers.
-  - **Maraleth:** a sea serpent of the deep, scales like mother-of-pearl.
-  - **Oldstone:** a mountain bear made half of rock and moss.
-  - **Aurelis:** a vast sky eagle, its feathers glowing like sunrise.
-- **Lord Vane:** a tall, polished courtier in black and silver with a crown-shaped brooch. Handsome and smiling. He is the real reason the magic is failing.
+- `{NAME}`: a {AGE}-year-old with {SKIN_TONE} skin, {HAIR_COLOUR} {HAIR_STYLE} hair, {EYE_COLOUR} eyes{GLASSES}. Everyday clothes, a small basket, and from chapter 2 onwards a pair of silver shoes with pointed toes and a round shining mark on {their} forehead where the Witch of the North kissed {them}.
+- **Ash:** {NAME}'s pet, a small {CREATURE} with bright black eyes and a lot of opinions, who never leaves {NAME}'s side.
+- **The Good Witch of the North:** a little old woman in a white gown sprinkled with small stars, with a pointed white hat.
+- **The Scarecrow:** a sack stuffed with straw, a painted face, an old pointed blue Munchkin hat and blue clothes. Floppy and cheerful.
+- **The Tin Woodman:** a man made all of tin, with an axe, a funnel hat and a little oil-can.
+- **The Cowardly Lion:** a huge, shaggy, golden lion who trembles at almost everything.
+- **Oz, the Great and Terrible:** first seen as an enormous head floating over a green marble throne; really a little old man with a bald head and a wrinkled face.
+- **The Wicked Witch of the West:** a one-eyed witch with an umbrella and a silver whistle. Spiky, not scary-gory.
+- **Glinda, the Good Witch of the South:** beautiful, with rich red hair and a pure white dress.
 
 ---
 
 ## Page 1 · Front cover
-**Title (typeset):** {NAME} and the Guardians of the Hidden Kingdom
-**Prompt:** Square. {NAME} in a cream cloak stands on a rocky outcrop beside Ash the {CREATURE}, looking out over a hidden kingdom in a valley ringed by mountains. Four colossal guardian silhouettes are faint in the clouds: a stag, a serpent, a bear and an eagle. God-rays break through a stormy sky. Calm band at top for the title.
+**Title (typeset):** {NAME} and the Wizard of Oz
+**Prompt:** Square. {NAME} in silver shoes walks down a winding yellow brick road towards the shining green towers of the Emerald City, Ash at {their} heels, with the Scarecrow, the Tin Woodman and the Cowardly Lion beside {them}. Bright blue sky with a far-off funnel cloud fading away. Calm band at top for the title.
 
 ## Page 2 · Inside front cover
-**Prompt:** An endpaper map of the Hidden Kingdom, painted like an illuminated manuscript. Four regions (forest, sea, mountains, sky-cliffs) ring a central castle, with guardian emblems in each corner. No lettering.
+**Prompt:** An endpaper map of the Land of Oz in an old storybook style: a square country split into four coloured lands (blue in the east, yellow in the west, red in the south, purple in the north) around a green Emerald City in the middle, with the yellow brick road winding through, a poppy field, a forest and the deadly desert all around the edges. No lettering.
 
 ## Page 3 · Dedication ✎
-**Text:** {DEDICATION}. *Default:* "For {NAME}, who was always worthy."
-**Prompt:** A spot illustration of a glowing four-pointed star clasp resting on a folded cream cloak.
+**Text:** {DEDICATION}. *Default:* "For {NAME}, who had it in {them} all along."
+**Prompt:** A spot illustration of a pair of silver shoes with pointed toes, side by side, glinting.
 
 ---
 
-## Chapter 1 · The Summons · pages 4–7
-**Spread (4–5):** "The Summons"
-*Text:* It started with a feather. A single golden feather, drifting down from a clear blue sky into {NAME}'s backyard. When {NAME} picked it up, it was warm, and it was humming.
-*Prompt:* An ordinary backyard in summer. {NAME} looks up at a single glowing golden feather drifting down from a cloudless sky. Calm sky for text.
+## Chapter 1 · The Cyclone · pages 4–7
+**Spread (4–5):** "The Cyclone"
+*Text:* {NAME} was staying with {their} aunt and uncle on the great grey prairie, where there was nothing but flat land in every direction, and the sun had baked the grass and even the paint on the house the same dull grey. Then, one afternoon, the wind began to moan, and far away in the north, the sky started to spin.
+*Prompt:* The great flat grey Kansas prairie under a heavy sky, a small grey one-room farmhouse in the middle of it. {NAME} stands in the yard holding Ash, looking at a dark funnel cloud twisting on the horizon. Calm sky for text.
 
 **Text page (6):**
-That night, the feather glowed so brightly that {NAME} couldn't sleep. When {they} held it to the window, the light stretched out across the garden and drew a doorway in the air: a shimmering arch, with mountains on the other side.
+"It's a cyclone!" shouted {NAME}'s uncle. "Into the cellar, quick!"
 
-{NAME} knew {they} should probably tell someone. {They} also knew that if {they} did, nobody would believe {them}, and the door might be gone by morning.
+Everyone ran for the little trapdoor in the floor. But Ash, who did not like storms one bit, dived under the bed, and {NAME} went back for {them}.
 
-So {NAME} put on {their} shoes, took a deep breath, and stepped through.
+{NAME} had just grabbed Ash when there came a great shriek from the wind, and the whole house shook so hard that {NAME} sat down on the floor with a bump.
 
-On the other side, it was dawn. A cold wind blew across a mountain pass, and in the valley below lay a kingdom {NAME} had never seen on any map: a white castle, a river like a silver ribbon and four great regions spreading out like the petals of a flower.
+Then a strange thing happened.
 
-And standing on the path, leaning on a staff of white wood, was a very old woman wearing a cloak made of feathers.
+The house whirled around two or three times and rose slowly through the air. Up and up it went, right to the very top of the cyclone, and there it stayed, carried along as easily as a feather.
 
-"So," she said, looking {NAME} up and down. "You're the one the feather chose. You're smaller than I expected."
+It was very dark, and the wind howled horribly. Ash ran about barking, and the house rocked gently like a cradle. Hours passed. And after a while, because there was nothing else to do and nobody to ask, {NAME} curled up on the bed with Ash, closed {their} eyes, and fell fast asleep.
 
-"Sorry," said {NAME}.
-
-The old woman laughed. "Don't be. The best ones always are."
-
-*Spot:* The golden feather glowing on a windowsill.
+*Spot:* A small trapdoor in a wooden floor, half open.
 
 **Full page (7):**
-*Prompt:* {NAME} steps through a shimmering arch of light from a dark bedroom onto a dawn-lit mountain pass, the hidden kingdom spread out in the valley below. Queen Seraphine waits on the path.
+*Prompt:* The little grey farmhouse lifted high into the whirling heart of the cyclone, spinning gently, with {NAME} and Ash peering out of the window at the wind all around them.
 
-## Chapter 2 · The Failing Magic · pages 8–11
-**Spread (8–9):** "The Failing Magic"
-*Text:* The old woman was Queen Seraphine, and her kingdom was dying. "For a thousand years, four guardians have protected us," she said. "Their magic is a shield around the valley. But the shield is fading, and the guardians no longer answer when I call."
-*Prompt:* A castle balcony overlooking the valley. A huge, faint, cracking dome of light arches over the whole kingdom, with gaps where storm clouds press in. The Queen and {NAME} look up at it. Calm sky for text.
+## Chapter 2 · The Silver Shoes · pages 8–11
+**Spread (8–9):** "The Silver Shoes"
+*Text:* {NAME} woke up with a jolt. The house had landed. {NAME} opened the door, and gasped. Outside was the most beautiful country {they} had ever seen: green grass, tall trees heavy with fruit, flowers everywhere, and birds with bright, rare feathers singing in the branches.
+*Prompt:* The little grey farmhouse sitting in a lush, colourful meadow in the Munchkin country, all blue fences and round blue houses, bright flowers and fruit trees. {NAME} stands in the doorway with Ash, amazed. A group of small Munchkins in blue and an old woman in a starry white gown approach. Calm sky for text.
 
 **Text page (10):**
-"Why me?" asked {NAME}.
+Three little men in blue and a tiny old woman in a white gown covered in stars came towards the house. They bowed very low.
 
-"The feather only falls when the kingdom needs a guardian who has never been one before," said the Queen. "Someone who doesn't know the old ways, and so isn't stuck in them."
+"You are welcome, most noble Sorceress, to the land of the Munchkins," said the old woman. "We are grateful to you for having killed the Wicked Witch of the East."
 
-A tall man in black and silver swept onto the balcony. He bowed so low his brooch nearly touched the floor. "Lord Vane, Your Majesty's most loyal servant." He smiled at {NAME}. It was a very nice smile. {NAME} didn't trust it one bit.
+{NAME} looked round. Sticking out from under the corner of the house were two feet in silver shoes with pointed toes. And then, as they watched, the feet shrivelled away in the sun, and nothing was left but the silver shoes.
 
-"The child must visit each guardian and earn their trust," said the Queen. "Only then can the shield be restored."
+"She was a very wicked witch," said the old woman, who was the Good Witch of the North. "The shoes are yours now. There is a charm about them, though none of us knows what it is."
 
-"How wonderful," said Lord Vane. "And should the child happen to find the Crown of Light along the way, the one the old stories speak of, do bring it straight to me. For safekeeping."
+"I just want to go home," said {NAME}.
 
-That night, in a tower room, {NAME} found a creature curled at the foot of {their} bed: a young {CREATURE}, no bigger than a large dog, with a white-gold mark on its forehead. It opened one eye and yawned. *I'm Ash,* said a voice inside {NAME}'s head. *I'm coming with you. Don't argue.*
+The Munchkins shook their heads. All around Oz lay a great desert that no one could cross. "Only Oz himself can help you," said the Witch. "Go to the City of Emeralds. Follow the road of yellow brick." Then she kissed {NAME} gently on the forehead, and where her lips touched, they left a round, shining mark. "No one will dare harm a person who has been kissed by the Witch of the North."
 
-*Spot:* Lord Vane's crown-shaped brooch.
+*Spot:* A pair of silver shoes with pointed toes, glinting in the grass.
 
 **Full page (11):**
-*Prompt:* A round tower bedroom by moonlight. {NAME} in bed, face to face with Ash, a young {CREATURE} with a glowing forehead mark, curled on the blanket.
+*Prompt:* {NAME}, now wearing the silver shoes, a shining round mark on {their} forehead, sets off down the start of the yellow brick road with a basket and Ash trotting ahead, while the Munchkins and the Good Witch of the North wave goodbye.
 
-## Chapters 3–6 · The four guardians · pages 12–27
-Each guardian has a full chapter in the buyer's region order, taken from the guardian bank. In each one:
-- {NAME} is tested, not on strength but on a quality: patience, honesty, humility and sacrifice.
-- {NAME} earns a coloured stripe on {their} sash.
-- {NAME} finds one clue that Lord Vane is behind the failing magic.
-- In chapter 3, {NAME} first discovers {ABILITY}.
-- In chapter 6, the extra guardian avatars join {them} if chosen.
+## Chapters 3–6 · The four companions · pages 12–27
+Each companion has a full chapter, in the order of Baum's book, taken from the companion bank: the Scarecrow (chapter 3), the Tin Woodman (chapter 4), the Cowardly Lion and the Kalidahs (chapter 5), and the poppy field (chapter 6). In each one:
+- The friends meet a danger on the road, and the one who says he lacks something turns out to have it in plenty.
+- {NAME} learns one more thing about being brave, kind and clever, without noticing.
+- The Emerald City gets a little closer, shining green on the horizon.
 
-## Chapter 7 · The Crown of Light · pages 28–31
-**Spread (28–29):** "The Crown of Light"
-*Text:* With all four guardians' trust, {NAME} rode Ash back to the castle, and found Lord Vane standing in the throne room. On his head, blazing with stolen light, was the Crown of Light.
-*Prompt:* A vast throne room, its windows cracked and storm clouds swirling outside. Lord Vane stands on the dais wearing a blazing crown, tendrils of light being pulled out of the four guardian banners on the walls into it. {NAME} and a now horse-sized Ash stand at the doors. Calm upper area for text.
+## Chapter 7 · The Wicked Witch of the West · pages 28–31
+**Spread (28–29):** "The Wicked Witch of the West"
+*Text:* In the Emerald City everyone wore green spectacles, and everything shone. Oz, the Great and Terrible, appeared to {NAME} as an enormous head with no body, floating over a throne of green marble. "I will send you home," boomed the head, "when you have destroyed the Wicked Witch of the West."
+*Prompt:* The green marble throne room of the Emerald City, glittering with emeralds. An enormous bald head with no body floats over the throne. {NAME}, Ash, the Scarecrow, the Tin Woodman and the Lion, all wearing green spectacles, stand before it, very small. Calm upper area for text.
 
 **Text page (30):**
-"You've been stealing their magic," said {NAME}. "That's why the shield is failing."
+The Wicked Witch of the West had only one eye, but it was as powerful as a telescope, and she saw them coming from miles away. She put on her Golden Cap and stood on her left foot. *"Ep-pe, pep-pe, kak-ke!"* she cried. *"Hil-lo, hol-lo, hel-lo! Ziz-zy, zuz-zy, zik!"* And the sky went dark with the beating of wings, as a band of Winged Monkeys came swooping down.
 
-"Stealing?" Lord Vane laughed. "Collecting. The guardians are old and slow. With all their power in one place, I can protect this kingdom properly. Forever." He held out his hand. "Join me, little guardian. Wear the crown with me. You'd never be small again."
+They scattered the Scarecrow's straw. They dropped the Tin Woodman on the rocks. They tied up the Lion. But when they came to {NAME}, they stopped, because of the shining mark on {their} forehead. Nobody dared harm a person kissed by the Witch of the North.
 
-For a moment, {NAME} imagined it: all that power, all that light, nobody ever telling {them} {they} {were} too young or too little.
+So the Witch made {NAME} her servant instead. {NAME} scrubbed her floors and fed her fire, and every night crept out to bring the Lion his supper. And all the time, the Witch was plotting how to steal the silver shoes.
 
-Then {they} remembered Thornhart's patience, Maraleth's honesty, Oldstone's humility and Aurelis's sacrifice. None of the guardians had been worthy because they were strong. They were worthy because they gave their strength away.
+One day she tripped {NAME} up with an invisible iron bar, and snatched one shoe right off {their} foot.
 
-"No," said {NAME}.
+That was too much. {NAME} picked up the bucket of water {they} {were} mopping with, and threw it all over her.
 
-{They} raised {their} hands and used {ABILITY}, not to fight Lord Vane, but to give. {NAME} poured {their} own light into the cracked banners, one by one, until the guardians' magic remembered where it belonged. The crown flickered. Lord Vane staggered. And all the stolen light rushed out of the crown and back across the kingdom, like a tide going home.
+The Witch began to shrink. "See what you have done!" she screamed. "In a minute I shall melt away!" And she melted away, like brown sugar, into a shapeless brown puddle on the kitchen floor.
 
-*Spot:* The Crown of Light falling, dark and empty, onto the marble floor.
+*Spot:* An empty bucket on its side, and a single silver shoe beside a small brown puddle.
 
 **Full page (31):**
-*Prompt:* The climax. {NAME} stands with arms outstretched, {ABILITY} flowing out (see ability bank) towards four glowing banners, while the light streams out of Lord Vane's crown. Ash spreads its wings protectively behind {NAME}. Dramatic god-rays.
+*Prompt:* The witch's yellow castle in the Winkie country. In the stone kitchen, the one-eyed Wicked Witch of the West shrinks and melts into a puddle while {NAME} stands holding an empty bucket, Ash barking at {their} feet, and the freed Winkies in yellow peer round the door, astonished.
 
-## Chapter 8 · The Guardian · pages 32–35
-**Spread (32–33):** "The Guardian"
-*Text:* Outside, the shield blazed back into life, whole and golden, arching over the valley. And from the four corners of the kingdom, the guardians came.
-*Prompt:* The four colossal guardians (stag, serpent, bear, eagle) arrive at the castle beneath a restored golden dome of light, bowing their great heads. {NAME} and Ash stand on the castle steps; crowds of people cheer below. Calm sky for text.
+## Chapter 8 · The Great Humbug · pages 32–35
+**Spread (32–33):** "The Great Humbug"
+*Text:* Back in the throne room, the voice of Oz kept making excuses. Then Ash, who had never liked shouting, ran at a screen in the corner and knocked it over with a crash. Behind it stood a little old man, with a bald head and a wrinkled face, who seemed just as surprised as they were.
+*Prompt:* The throne room. A tall folding screen has toppled over, revealing a small, bald, embarrassed old man with a speaking-trumpet and levers. Ash stands on the fallen screen, tail up. {NAME} and the three companions stare in disbelief. Calm wall for text.
 
 **Text page (34):**
-Lord Vane was not thrown in a dungeon. The Queen, who was wiser than anyone {NAME} had ever met, sent him to the mountains to work with Oldstone for a year, "to learn what strength is actually for."
+"I am Oz, the Great and Terrible," said the little man, in a trembling voice. "But don't strike me, please don't! I'm just a common man. I'm a humbug."
 
-Then she called {NAME} forward and fastened a cloak of cream wool around {their} shoulders, with a small clasp shaped like a four-pointed star.
+He had come from the very same place as {NAME}, long ago, in a balloon. He had no magic at all.
 
-"A guardian of the Hidden Kingdom," she said, "is not the strongest, or the cleverest, or the bravest. A guardian is the one who would rather give their light away than keep it. You showed us that. You were worthy before you ever got here, {NAME}. You just needed the chance to find out."
+"But you promised me brains!" said the Scarecrow.
 
-Ash pressed its warm head against {NAME}'s shoulder. *Told you,* it said. *Smaller than expected. Best ones always are.*
+"You don't need them," said Oz. "You're learning something every day." But the Scarecrow insisted, so Oz filled his head with bran, mixed with pins and needles, and the Scarecrow felt very sharp indeed. He gave the Tin Woodman a beautiful heart made of silk and stuffed with sawdust, and the Lion a green drink in a dish. "Courage," said Oz, "is always inside one."
 
-*Spot:* The four-pointed star clasp, glowing.
+Nobody had the heart to tell them it was all a trick. And besides, it wasn't. The Scarecrow had made every good plan. The Tin Woodman had cried over a beetle. The Lion had faced the Kalidahs. They had always had what they wanted. They just hadn't believed it.
+
+Then Glinda, the good witch of the south, told {NAME} the secret of the silver shoes. "They can carry you anywhere in the world in three steps. All you have to do is knock the heels together three times and tell the shoes where you want to go."
+
+*Spot:* The Scarecrow's head stuffed with bran, a few pins and needles sticking out at jaunty angles.
 
 **Full page (35):**
-*Prompt:* In the great hall, Queen Seraphine fastens a cream cloak with a star clasp on {NAME}'s shoulders, Ash beside them. Light streams through restored stained-glass windows showing the four guardians.
+*Prompt:* Glinda's red palace in the Quadling country. Glinda, with red hair and a white gown, sits on a ruby throne. {NAME} hugs the Scarecrow, the Tin Woodman (crying rusty tears) and the Lion goodbye, Ash tucked under {their} arm, silver shoes gleaming.
 
 ## Pages 36–37 · Epilogue spread
-**Text:** {NAME} went home through the shimmering door the next morning, and nobody noticed {they}'d been gone. But every now and then, a golden feather drifts down from a clear blue sky. And {NAME} knows that, somewhere beyond the mountains, a kingdom is safe, because {they} once chose to give {their} light away.
-**Prompt:** {NAME} in {their} backyard at sunset, in everyday clothes but with the star clasp pinned to {their} jacket, looking up at a golden feather drifting down. In the clouds, a faint shape of Ash flying. Calm sky for text.
+**Text:** {NAME} held Ash tight, knocked {their} heels together three times and said, "Take me home!" Three whirling steps, and {NAME} was rolling over and over in the grey prairie grass, right in front of a brand-new farmhouse. The silver shoes had fallen off in the air and were lost forever in the desert. But {NAME} didn't mind. {Their} aunt came running out of the house, and {NAME} ran into her arms. "Where in the world did you come from?" she cried. "From the Land of Oz," said {NAME}. "And oh, I'm so glad to be at home again! There is no place like home."
+**Prompt:** Golden evening on the grey prairie. {NAME}, barefoot, runs into the arms of {their} aunt in front of a new little farmhouse, Ash leaping alongside. Far off in the sky, faint as a dream, a glimmer of green towers and a yellow road. Calm sky for text.
 
 ## Page 38 · Closing photo ✎
-**Text:** "Our guardian, {NAME}. Always worthy. Love, {BUYER_SIGNOFF}"
-**Layout:** The buyer's photo framed inside a four-pointed star border. Without a photo: the star clasp on cream cloth.
+**Text:** "To {NAME}: you had brains, heart and courage all along. Love, {BUYER_SIGNOFF}"
+**Layout:** The buyer's photo framed in an emerald-green border set with tiny painted gems. Without a photo: the silver shoes on the yellow brick road.
 
 ## Page 39 · Inside back cover
-The map endpaper from page 2, with a golden dome painted over the valley.
+The map endpaper from page 2, with a tiny pair of silver footprints at the edge of the desert.
 
 ## Page 40 · Back cover
-**Prompt:** Square. Ash the {CREATURE} silhouetted against a golden sunrise over the mountains. A clean band for the logo.
+**Prompt:** Square. A yellow brick road winding away towards shining green towers on the horizon, a pair of silver shoes resting at the start of it, and Ash sitting beside them. A clean band for the logo.
 
 ---
 
-## Guardian bank (chapters 3–6)
+## Companion bank (chapters 3–6)
 
-### Thornhart, guardian of the forest (test: patience; colour: green)
-**Spread text:** The forest was so old the trees had faces. At its heart, in a ring of standing stones, waited Thornhart: a stag as tall as a house, with antlers covered in flowers.
-**Spread prompt:** A deep ancient forest with mossy giant trees, light falling in shafts on a ring of standing stones where a colossal stag with flower-covered antlers stands. {NAME} and Ash approach small and awed. Calm canopy for text.
-**Text page:** Thornhart said nothing. Not a word. {NAME} asked questions, explained {their} mission and even sang (badly). Nothing. So {NAME} sat down. And waited. The sun crossed the sky. A deer came. Then a fox. Then birds landed on {NAME}'s shoulders. As the moon rose, Thornhart finally lowered his head. *The forest teaches one thing,* he said. *Everything grows in its own time. You learned that faster than most.* A green stripe appeared on {NAME}'s sash. *(First time in the story only: "As {NAME} touched Thornhart's nose, something woke inside {them}: {ABILITY_DISCOVERY}.")* **Clue:** Thornhart's oldest flower had been snipped, and a silver thread was caught on the stone.
-**Full-page prompt:** Moonlight in the stone ring. The giant stag bows its flowered antlers to {NAME}, who sits cross-legged with birds and a fox around {them}.
+### The Scarecrow (chapter 3: brains)
+**Spread text:** Where the road ran past a great cornfield, a Scarecrow was stuck high up on a pole to keep the birds away. As {NAME} looked up at his painted face, one of his eyes slowly winked.
+**Spread prompt:** A golden cornfield beside the yellow brick road. A floppy straw-stuffed Scarecrow in blue Munchkin clothes and a pointed hat hangs on a pole, winking down at {NAME}, who stands with {their} basket and Ash, startled. Calm sky for text.
+**Text page:** "Good day," said the Scarecrow, rather huskily. {NAME} lifted him down off the pole, and he stretched and yawned. "Thank you. I feel like a new man." He explained that he had no brains at all, only straw, and that this made him very unhappy. "I don't mind my legs and arms and body being stuffed, because I cannot get hurt. But I do not want people to call me a fool." "Come with me," said {NAME}. "Oz might give you some." So the Scarecrow came, though he kept falling into the holes in the road. Before long, it was the Scarecrow who noticed that the road was broken ahead, who worked out that they could jump the gaps if they took a run-up, and who remembered where they'd seen a stream for Ash to drink. "For someone with no brains," said {NAME}, "you have a lot of good ideas." "Do I?" said the Scarecrow, delighted. "Then I must be very lucky."
+**Full-page prompt:** {NAME} and the Scarecrow walk arm in arm down the yellow brick road, the Scarecrow's knees wobbling, Ash running ahead. Blue Munchkin farmhouses dot the fields behind them.
 
-### Maraleth, guardian of the sea (test: honesty; colour: teal)
-**Spread text:** The sea guardian lived beneath a whirlpool. Ash flew {NAME} over the waves until a coil of pearl-white scales rose from the water, taller than the castle.
-**Spread prompt:** A churning sea under a storm sky, with a colossal pearl-scaled sea serpent rising in coils from a whirlpool. {NAME} rides Ash above the spray. Calm sky for text.
-**Text page:** "Why do you want my trust?" asked Maraleth. {NAME} started to say something grand about saving the kingdom. Then {they} stopped. "Honestly? I'm scared. And I want to prove I'm not too small." The serpent's eyes softened. "Every hero who came before said 'for glory.' You are the first to tell the truth." A teal stripe appeared. **Clue:** at the bottom of the whirlpool, a silver lantern was draining light from the sea.
-**Full-page prompt:** The great sea serpent lowers its head to the surface, eye to eye with {NAME}, who stands on Ash's back on a wave crest.
+### The Tin Woodman (chapter 4: heart)
+**Spread text:** In a deep, dark forest, {NAME} heard a groan. Standing by a half-chopped tree, with his axe raised in the air, was a man made entirely of tin. He was rusted so stiff that he could not move at all.
+**Spread prompt:** A thick dark forest along the road. A Tin Woodman stands frozen mid-swing beside a half-chopped tree, rusted stiff, his axe raised. {NAME} and the Scarecrow approach, and {NAME} holds up a small oil-can. Calm canopy for text.
+**Text page:** "An oil-can," he managed to croak. "In my cottage." {NAME} found it, and oiled his neck, and his arms, and his jaw, until he could move again. "I have been standing there for a whole year," he said, heaving a great sigh. "You have certainly saved my life." He had once been an ordinary man, he explained, but bit by bit his body had been replaced with tin, and the tinsmith had forgotten to give him a heart. "I would like Oz to give me one." So he came with them. He chopped a way through the trees. He carried Ash across a river. And when he accidentally stepped on a beetle, he cried so hard that his jaw rusted shut, and {NAME} had to oil it all over again. "For someone without a heart," said {NAME}, "you care about everything." "I have to be careful," said the Tin Woodman, wiping his eyes. "When I have a heart, it will tell me what to do."
+**Full-page prompt:** {NAME} oiling the Tin Woodman's jaw while he weeps over a tiny beetle on the path, the Scarecrow holding an oil-can and Ash looking on sympathetically. Shafts of light in the dark forest.
 
-### Oldstone, guardian of the mountains (test: humility; colour: slate grey)
-**Spread text:** High in the mountains, half buried in snow, lay what looked like a hill of mossy rock. It was breathing. Oldstone the bear opened one enormous eye.
-**Spread prompt:** A snowy mountain plateau where a gigantic bear made of rock and moss lies like a hill, one great eye open. {NAME} and Ash, small, approach through the snow. Calm sky for text.
-**Text page:** Oldstone asked {NAME} to carry a single pebble to the top of the peak. It should have been easy. But {NAME} kept stopping to help: a lost goat, a family whose cart was stuck, a bird with a broken wing. By the time {they} reached the top, it was night, and {they} felt like {they}'d failed. "Others ran straight up," rumbled Oldstone. "They reached the top by noon. Not one of them stopped to help. You understood that the pebble was never the point." A grey stripe appeared. **Clue:** a silver chain had been hammered into the mountain's heart.
-**Full-page prompt:** Night on the snowy summit. {NAME} hands a small pebble to the colossal stone bear while the goat, the family and a bandaged bird watch from below.
+### The Cowardly Lion (chapter 5: courage)
+**Spread text:** With a terrible roar, a great Lion bounded onto the road. With one blow of his paw, he sent the Scarecrow spinning, and he opened his mouth to bite Ash. {NAME} rushed forward and slapped the Lion right on the nose.
+**Spread prompt:** The yellow brick road through the forest. A huge shaggy golden Lion recoils, rubbing his nose with a paw and looking hurt, while {NAME} stands in front of Ash with {their} hand raised. The Scarecrow sits dizzily in the road. Calm sky for text.
+**Text page:** "Don't you dare bite Ash!" shouted {NAME}. "You ought to be ashamed of yourself, a big beast like you, biting a poor little animal!" "I didn't bite him," said the Lion, rubbing his nose. And then, to everyone's surprise, he began to cry. "I know. I'm a coward. I've always known it." He came with them, hoping Oz would give him courage. Soon they came to a deep ditch, and on the other side lived the Kalidahs: monsters with the bodies of bears and the heads of tigers. The Kalidahs came racing across a fallen tree. The Lion turned to {NAME}, trembling all over. "Get behind me," he said. "I will fight them as long as I am alive." And he roared so loudly that the Kalidahs stopped dead, just long enough for the Tin Woodman to chop the tree, and the monsters fell into the gulf. "For a coward," said {NAME}, "you were very brave." "I was terrified," said the Lion. "That," said {NAME}, "is exactly what brave is."
+**Full-page prompt:** The Lion stands roaring at the edge of a deep ravine, mane blazing, while two Kalidahs (bear bodies, tiger heads) tumble down on a falling tree trunk. Behind the Lion, {NAME} clutches Ash and the Tin Woodman lowers his axe.
 
-### Aurelis, guardian of the sky (test: sacrifice; colour: gold)
-**Spread text:** On the highest cliffs, where the clouds broke like waves, lived Aurelis, an eagle so huge its wings could shade a town. And Aurelis was sick. Its feathers were dimming.
-**Spread prompt:** Towering cliffs above a sea of clouds at sunrise. A vast eagle with glowing feathers sits on the highest peak, its light flickering weakly. {NAME} rides Ash towards it. Calm sky for text.
-**Text page:** "My light is almost gone," said Aurelis. "Something is draining it." {NAME} knew what to do, and didn't want to do it. {They} took the golden feather that had brought {them} here, {their} only way home, and placed it among Aurelis's feathers. Light flared. The eagle stood tall again. "That was your door home," said Aurelis softly. "I know," said {NAME}. "You needed it more." The eagle bowed. *There is always another door for those who give.* A gold stripe appeared, the last. *(If extra guardian avatars were chosen: "On the cliffs, {NAME} met {G1} and {G2}, apprentice guardians from the far valleys, who had been chosen too.")* **Clue:** where the feather had been, a silver thread led all the way back to the castle.
-**Full-page prompt:** {NAME} places a golden feather among the dim feathers of the giant eagle, and light flares out across the cliffs and clouds.
-
-## Ability bank
-
-| Ability | Discovery (chapter 3) | Visual in the climax |
-| --- | --- | --- |
-| Light-weaving | "threads of light spun from {their} fingertips" | Glowing golden threads weaving outwards |
-| Plant-calling | "vines and flowers bloomed wherever {they} pointed" | Flowering vines rushing up the banners |
-| Wind-speaking | "the wind answered when {they} called it by name" | Spiralling ribbons of visible wind |
-| Healing touch | "a wilted flower straightened under {their} hand" | A soft green glow spreading from {their} palms |
-| Stone-shaping | "a rock softened like clay in {their} hands" | Stone rising and shaping into protective arches |
+### The Poppy Field (chapter 6: loyalty)
+**Spread text:** At last they saw the Emerald City, shining green on the edge of the sky. Between them and it lay a great field of scarlet poppies, so bright they almost dazzled the eyes, with a scent so sweet and heavy that it made {NAME} yawn.
+**Spread prompt:** A vast sea of scarlet poppies under a blue sky, with the green towers of the Emerald City glittering on the far horizon. {NAME}, yawning, walks into the flowers with Ash, the Scarecrow, the Tin Woodman and the Lion. Calm sky for text.
+**Text page:** The poppies had a magic in them: if you breathed their scent for long enough, you fell asleep, and never woke up. Soon {NAME}'s eyes closed. Ash curled up beside {them}. The Scarecrow and the Tin Woodman, who were made of straw and tin and did not breathe, picked {NAME} and Ash up and carried them out of the field. But the Lion was far too heavy to carry. He fell asleep in the middle of the poppies, and they had to leave him there. "We can't just leave him," said {NAME}, when {they} woke up. So they didn't. The Tin Woodman saved the Queen of the Field Mice from a wildcat, and she called her people: thousands and thousands of tiny mice, each with a piece of string. They tied the strings to a little cart the Tin Woodman had made, and together, the mice and the friends pulled the great sleeping Lion out of the poppies and into the fresh air. When he woke, he was very surprised to be alive. "Nobody leaves a friend behind," said {NAME}.
+**Full-page prompt:** Thousands of tiny field mice, each with a string in its mouth, pulling a little wooden cart carrying the huge sleeping Lion out of the scarlet poppy field. {NAME}, Ash, the Scarecrow and the Tin Woodman help pull at the front. The Emerald City glitters in the distance.
